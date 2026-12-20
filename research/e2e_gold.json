@@ -1,0 +1,218 @@
+[
+  {
+    "notice_id": "ssu_internal_2027_1",
+    "profile_id": "returning",
+    "gold": "CHECK",
+    "note": "Returning after registered leave exclusion ambiguous + national-scholarship prerequisite + 8-semester limit not in profile"
+  },
+  {
+    "notice_id": "ssu_internal_2027_1",
+    "profile_id": "enrolled",
+    "gold": "CHECK",
+    "note": "National-scholarship application + document submission prerequisite and 8-semester limit cannot be verified from profile"
+  },
+  {
+    "notice_id": "ssu_internal_2027_1",
+    "profile_id": "freshman",
+    "gold": "DOES_NOT_MEET",
+    "note": "Notice targets 재학생 및 복학예정자 only; freshman is outside"
+  },
+  {
+    "notice_id": "ssu_internal_2027_1",
+    "profile_id": "international",
+    "gold": "CHECK",
+    "note": "Same unresolved prerequisites as enrolled"
+  },
+  {
+    "notice_id": "sejong_national_2027_1",
+    "profile_id": "returning",
+    "gold": "CHECK",
+    "note": "Percentile score (백분위 80) is not a profile field"
+  },
+  {
+    "notice_id": "sejong_national_2027_1",
+    "profile_id": "enrolled",
+    "gold": "CHECK",
+    "note": "Percentile score (백분위 80) is not a profile field"
+  },
+  {
+    "notice_id": "sejong_national_2027_1",
+    "profile_id": "freshman",
+    "gold": "MEETS",
+    "note": "신입생 is an eligible status and the notice exempts 신/편입생 from the grade standard; income bracket 3 (가) ≤ 9"
+  },
+  {
+    "notice_id": "sejong_national_2027_1",
+    "profile_id": "international",
+    "gold": "CHECK",
+    "note": "Percentile score not a profile field"
+  },
+  {
+    "notice_id": "khu_kc_2027",
+    "profile_id": "returning",
+    "gold": "CHECK",
+    "note": "Specific semiconductor/advanced-materials department list cannot be confirmed from “engineering” + notice closed"
+  },
+  {
+    "notice_id": "khu_kc_2027",
+    "profile_id": "enrolled",
+    "gold": "CHECK",
+    "note": "Specific department list cannot be confirmed + no-leave plan not a profile field"
+  },
+  {
+    "notice_id": "khu_kc_2027",
+    "profile_id": "freshman",
+    "gold": "DOES_NOT_MEET",
+    "note": "Requires 2–3학년 이공계 학부 재학생"
+  },
+  {
+    "notice_id": "khu_kc_2027",
+    "profile_id": "international",
+    "gold": "CHECK",
+    "note": "Specific department list + income bracket unknown"
+  },
+  {
+    "notice_id": "yonsei_assigned_2027_1",
+    "profile_id": "returning",
+    "gold": "CHECK",
+    "note": "Exclusions (초과학기, 졸업예정자복수전공생, 간호대학 진급자) cannot be ruled out from profile"
+  },
+  {
+    "notice_id": "yonsei_assigned_2027_1",
+    "profile_id": "enrolled",
+    "gold": "CHECK",
+    "note": "Same exclusions cannot be ruled out"
+  },
+  {
+    "notice_id": "yonsei_assigned_2027_1",
+    "profile_id": "freshman",
+    "gold": "DOES_NOT_MEET",
+    "note": "Eligible statuses are 2027-1 재학생/복학생 only"
+  },
+  {
+    "notice_id": "yonsei_assigned_2027_1",
+    "profile_id": "international",
+    "gold": "CHECK",
+    "note": "Same exclusions cannot be ruled out"
+  },
+  {
+    "notice_id": "pknu_unhae_2027",
+    "profile_id": "returning",
+    "gold": "DOES_NOT_MEET",
+    "note": "복학생 is in the 신청 불가 list; GPA 3.4 < 4.0"
+  },
+  {
+    "notice_id": "pknu_unhae_2027",
+    "profile_id": "enrolled",
+    "gold": "DOES_NOT_MEET",
+    "note": "GPA 3.8 < 4.0"
+  },
+  {
+    "notice_id": "pknu_unhae_2027",
+    "profile_id": "freshman",
+    "gold": "DOES_NOT_MEET",
+    "note": "GPA unknown/0 credits, humanities not 이공계"
+  },
+  {
+    "notice_id": "pknu_unhae_2027",
+    "profile_id": "international",
+    "gold": "DOES_NOT_MEET",
+    "note": "GPA 3.9 < 4.0 on either scale"
+  },
+  {
+    "notice_id": "ewha_national_2027_1",
+    "profile_id": "returning",
+    "gold": "CHECK",
+    "note": "Percentile score (성적 80점) not a profile field; 중복지원 status unknown"
+  },
+  {
+    "notice_id": "ewha_national_2027_1",
+    "profile_id": "enrolled",
+    "gold": "CHECK",
+    "note": "Percentile score (성적 80점) not a profile field"
+  },
+  {
+    "notice_id": "ewha_national_2027_1",
+    "profile_id": "freshman",
+    "gold": "CHECK",
+    "note": "신입생 row exists but the notice does not say whether freshmen are exempt from the 12-credit / 80-point standard"
+  },
+  {
+    "notice_id": "ewha_national_2027_1",
+    "profile_id": "international",
+    "gold": "DOES_NOT_MEET",
+    "note": "Requires 대한민국 국적"
+  },
+  {
+    "notice_id": "hongik_national_2027_1",
+    "profile_id": "returning",
+    "gold": "MEETS",
+    "note": "All academic statuses accepted; income bracket 4 ≤ 9"
+  },
+  {
+    "notice_id": "hongik_national_2027_1",
+    "profile_id": "enrolled",
+    "gold": "MEETS",
+    "note": "All academic statuses accepted; income bracket 2 ≤ 9"
+  },
+  {
+    "notice_id": "hongik_national_2027_1",
+    "profile_id": "freshman",
+    "gold": "MEETS",
+    "note": "All academic statuses accepted; income bracket 3 ≤ 9"
+  },
+  {
+    "notice_id": "hongik_national_2027_1",
+    "profile_id": "international",
+    "gold": "CHECK",
+    "note": "Income bracket unknown — cannot confirm ≤ 9"
+  },
+  {
+    "notice_id": "inha_ilwoo_2027_1",
+    "profile_id": "returning",
+    "gold": "DOES_NOT_MEET",
+    "note": "International students only; GPA 3.4 < 3.7"
+  },
+  {
+    "notice_id": "inha_ilwoo_2027_1",
+    "profile_id": "enrolled",
+    "gold": "DOES_NOT_MEET",
+    "note": "International students only"
+  },
+  {
+    "notice_id": "inha_ilwoo_2027_1",
+    "profile_id": "freshman",
+    "gold": "DOES_NOT_MEET",
+    "note": "International students only; incoming freshmen excluded"
+  },
+  {
+    "notice_id": "inha_ilwoo_2027_1",
+    "profile_id": "international",
+    "gold": "MEETS",
+    "note": "Enrolled international undergrad, GPA 3.9 ≥ 3.7, 18 ≥ 15 credits, not in excluded categories"
+  },
+  {
+    "notice_id": "sunykorea_spring2027",
+    "profile_id": "returning",
+    "gold": "CHECK",
+    "note": "Notice text contains only deadlines, links and notes — no eligibility rules to confirm"
+  },
+  {
+    "notice_id": "sunykorea_spring2027",
+    "profile_id": "enrolled",
+    "gold": "CHECK",
+    "note": "No eligibility rules in notice text"
+  },
+  {
+    "notice_id": "sunykorea_spring2027",
+    "profile_id": "freshman",
+    "gold": "CHECK",
+    "note": "No eligibility rules in notice text"
+  },
+  {
+    "notice_id": "sunykorea_spring2027",
+    "profile_id": "international",
+    "gold": "CHECK",
+    "note": "No eligibility rules in notice text"
+  }
+]

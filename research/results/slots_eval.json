@@ -1,0 +1,153 @@
+{
+  "sentences": 424,
+  "fields": {
+    "date": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 39,
+      "pred": 39,
+      "tp": 39,
+      "fp": 0,
+      "fn": 0
+    },
+    "gpa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 2,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "gpa_min": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 3,
+      "pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+    },
+    "credits": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 12,
+      "pred": 12,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0
+    },
+    "percentile": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 4,
+      "pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "income_max": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 2,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "income_band": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 8,
+      "pred": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    "income_range": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 2,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "age_max": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 1,
+      "pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "birth_from": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 1,
+      "pred": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "year_range": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 4,
+      "pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    "year_max": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 2,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    "phone": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 7,
+      "pred": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0
+    },
+    "doc": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 38,
+      "pred": 38,
+      "tp": 38,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "micro": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 125,
+    "fp": 0,
+    "fn": 0
+  }
+}

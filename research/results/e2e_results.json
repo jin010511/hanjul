@@ -1,0 +1,612 @@
+{
+  "total_pairs": 36,
+  "labelled_pairs": 36,
+  "agree": 34,
+  "agreement": 0.9444,
+  "verdict_distribution": {
+    "CHECK": 19,
+    "DOES_NOT_MEET": 13,
+    "MEETS": 4
+  },
+  "false_green": 0,
+  "false_green_cases": [],
+  "false_negative_meets": 1,
+  "mismatches": [
+    {
+      "pair": "sejong_national_2027_1×freshman",
+      "predicted": "DOES_NOT_MEET",
+      "gold": "MEETS",
+      "note": "신입생 is an eligible status and the notice exempts 신/편입생 from the grade standard; income bracket 3 (가) ≤ 9"
+    },
+    {
+      "pair": "ewha_national_2027_1×freshman",
+      "predicted": "DOES_NOT_MEET",
+      "gold": "CHECK",
+      "note": "신입생 row exists but the notice does not say whether freshmen are exempt from the 12-credit / 80-point standard"
+    }
+  ],
+  "cases": [
+    {
+      "notice_id": "ssu_internal_2027_1",
+      "profile_id": "returning",
+      "verdict": "CHECK",
+      "count": 5,
+      "checks": [
+        "R15",
+        "R16",
+        "R17",
+        "R20",
+        "R21"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Returning after registered leave exclusion ambiguous + national-scholarship prerequisite + 8-semester limit not in profile"
+    },
+    {
+      "notice_id": "ssu_internal_2027_1",
+      "profile_id": "enrolled",
+      "verdict": "CHECK",
+      "count": 4,
+      "checks": [
+        "R15",
+        "R16",
+        "R20",
+        "R21"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "National-scholarship application + document submission prerequisite and 8-semester limit cannot be verified from profile"
+    },
+    {
+      "notice_id": "ssu_internal_2027_1",
+      "profile_id": "freshman",
+      "verdict": "DOES_NOT_MEET",
+      "count": 2,
+      "checks": [
+        "R15",
+        "R16",
+        "R20",
+        "R21"
+      ],
+      "fails": [
+        {
+          "id": "R12",
+          "summary": "Academic status must be one of: Returning after leave, Enrolled",
+          "calc": "Incoming freshman ∉ {Returning after leave, Enrolled}"
+        },
+        {
+          "id": "R19",
+          "summary": "Last-semester credits ≥ 15 (exception: 12 credits in year 4, semester 8)",
+          "calc": "Credits 0 < 15 ✗"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "Notice targets 재학생 및 복학예정자 only; freshman is outside"
+    },
+    {
+      "notice_id": "ssu_internal_2027_1",
+      "profile_id": "international",
+      "verdict": "CHECK",
+      "count": 4,
+      "checks": [
+        "R15",
+        "R16",
+        "R20",
+        "R21"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Same unresolved prerequisites as enrolled"
+    },
+    {
+      "notice_id": "sejong_national_2027_1",
+      "profile_id": "returning",
+      "verdict": "CHECK",
+      "count": 4,
+      "checks": [
+        "R02",
+        "R04",
+        "R23",
+        "R24"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Percentile score (백분위 80) is not a profile field"
+    },
+    {
+      "notice_id": "sejong_national_2027_1",
+      "profile_id": "enrolled",
+      "verdict": "CHECK",
+      "count": 4,
+      "checks": [
+        "R02",
+        "R04",
+        "R23",
+        "R24"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Percentile score (백분위 80) is not a profile field"
+    },
+    {
+      "notice_id": "sejong_national_2027_1",
+      "profile_id": "freshman",
+      "verdict": "DOES_NOT_MEET",
+      "count": 1,
+      "checks": [
+        "R02",
+        "R04",
+        "R24"
+      ],
+      "fails": [
+        {
+          "id": "R23",
+          "summary": "Last-semester credits ≥ 6 AND Last-semester percentile score ≥ 80 (percentile is not a profile field)",
+          "calc": "Credits 0 < 6 ✗"
+        }
+      ],
+      "gold": "MEETS",
+      "gold_note": "신입생 is an eligible status and the notice exempts 신/편입생 from the grade standard; income bracket 3 (가) ≤ 9"
+    },
+    {
+      "notice_id": "sejong_national_2027_1",
+      "profile_id": "international",
+      "verdict": "CHECK",
+      "count": 4,
+      "checks": [
+        "R02",
+        "R04",
+        "R23",
+        "R24"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Percentile score not a profile field"
+    },
+    {
+      "notice_id": "khu_kc_2027",
+      "profile_id": "returning",
+      "verdict": "CHECK",
+      "count": 3,
+      "checks": [
+        "R01",
+        "R02",
+        "R03"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Specific semiconductor/advanced-materials department list cannot be confirmed from “engineering” + notice closed"
+    },
+    {
+      "notice_id": "khu_kc_2027",
+      "profile_id": "enrolled",
+      "verdict": "CHECK",
+      "count": 2,
+      "checks": [
+        "R02",
+        "R03"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Specific department list cannot be confirmed + no-leave plan not a profile field"
+    },
+    {
+      "notice_id": "khu_kc_2027",
+      "profile_id": "freshman",
+      "verdict": "DOES_NOT_MEET",
+      "count": 2,
+      "checks": [
+        "R02",
+        "R04"
+      ],
+      "fails": [
+        {
+          "id": "R01",
+          "summary": "Academic status must be one of: Enrolled AND Year 2–3 AND Major field: Engineering / Natural sciences",
+          "calc": "Incoming freshman ∉ {Enrolled}"
+        },
+        {
+          "id": "R03",
+          "summary": "Major field: Natural sciences / Engineering — specific departments only (see quote)",
+          "calc": "Major field humanities ∉ {natural, engineering} ✗"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "Requires 2–3학년 이공계 학부 재학생"
+    },
+    {
+      "notice_id": "khu_kc_2027",
+      "profile_id": "international",
+      "verdict": "CHECK",
+      "count": 3,
+      "checks": [
+        "R02",
+        "R03",
+        "R05"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Specific department list + income bracket unknown"
+    },
+    {
+      "notice_id": "yonsei_assigned_2027_1",
+      "profile_id": "returning",
+      "verdict": "CHECK",
+      "count": 2,
+      "checks": [
+        "R03",
+        "R12"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Exclusions (초과학기, 졸업예정자복수전공생, 간호대학 진급자) cannot be ruled out from profile"
+    },
+    {
+      "notice_id": "yonsei_assigned_2027_1",
+      "profile_id": "enrolled",
+      "verdict": "CHECK",
+      "count": 2,
+      "checks": [
+        "R03",
+        "R12"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Same exclusions cannot be ruled out"
+    },
+    {
+      "notice_id": "yonsei_assigned_2027_1",
+      "profile_id": "freshman",
+      "verdict": "DOES_NOT_MEET",
+      "count": 1,
+      "checks": [
+        "R03",
+        "R12"
+      ],
+      "fails": [
+        {
+          "id": "R02",
+          "summary": "Academic status must be one of: Returning after leave, Enrolled AND GPA ≥ 2.5 (scale not stated) AND Last-semester credits ≥ 12",
+          "calc": "Incoming freshman ∉ {Returning after leave, Enrolled}"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "Eligible statuses are 2027-1 재학생/복학생 only"
+    },
+    {
+      "notice_id": "yonsei_assigned_2027_1",
+      "profile_id": "international",
+      "verdict": "CHECK",
+      "count": 2,
+      "checks": [
+        "R03",
+        "R12"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Same exclusions cannot be ruled out"
+    },
+    {
+      "notice_id": "pknu_unhae_2027",
+      "profile_id": "returning",
+      "verdict": "DOES_NOT_MEET",
+      "count": 2,
+      "checks": [],
+      "fails": [
+        {
+          "id": "R03",
+          "summary": "Academic status must be one of: Enrolled AND GPA ≥ 4.0 (scale not stated) AND Last-semester credits ≥ 12 AND Age < 27 (born on/after 2000-01-01) AND Year ≤ 3 AND Major field: Engineering / Natural sciences",
+          "calc": "Notice lists Enrolled — returning students need confirmation"
+        },
+        {
+          "id": "R09",
+          "summary": "Excluded if: Returning after leave OR Exchange student OR Graduating OR Military service OR On leave OR Transferred from another school",
+          "calc": "Your status (Returning after leave) is excluded ✗; Not Exchange student ✓; Not Graduating ✓; Not Military service ✓; Not On leave ✓; Not Transferred from another school ✓"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "복학생 is in the 신청 불가 list; GPA 3.4 < 4.0"
+    },
+    {
+      "notice_id": "pknu_unhae_2027",
+      "profile_id": "enrolled",
+      "verdict": "DOES_NOT_MEET",
+      "count": 1,
+      "checks": [],
+      "fails": [
+        {
+          "id": "R03",
+          "summary": "Academic status must be one of: Enrolled AND GPA ≥ 4.0 (scale not stated) AND Last-semester credits ≥ 12 AND Age < 27 (born on/after 2000-01-01) AND Year ≤ 3 AND Major field: Engineering / Natural sciences",
+          "calc": "Enrolled ∈ {Enrolled}"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "GPA 3.8 < 4.0"
+    },
+    {
+      "notice_id": "pknu_unhae_2027",
+      "profile_id": "freshman",
+      "verdict": "DOES_NOT_MEET",
+      "count": 1,
+      "checks": [],
+      "fails": [
+        {
+          "id": "R03",
+          "summary": "Academic status must be one of: Enrolled AND GPA ≥ 4.0 (scale not stated) AND Last-semester credits ≥ 12 AND Age < 27 (born on/after 2000-01-01) AND Year ≤ 3 AND Major field: Engineering / Natural sciences",
+          "calc": "Incoming freshman ∉ {Enrolled}"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "GPA unknown/0 credits, humanities not 이공계"
+    },
+    {
+      "notice_id": "pknu_unhae_2027",
+      "profile_id": "international",
+      "verdict": "DOES_NOT_MEET",
+      "count": 1,
+      "checks": [],
+      "fails": [
+        {
+          "id": "R03",
+          "summary": "Academic status must be one of: Enrolled AND GPA ≥ 4.0 (scale not stated) AND Last-semester credits ≥ 12 AND Age < 27 (born on/after 2000-01-01) AND Year ≤ 3 AND Major field: Engineering / Natural sciences",
+          "calc": "Enrolled ∈ {Enrolled}"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "GPA 3.9 < 4.0 on either scale"
+    },
+    {
+      "notice_id": "ewha_national_2027_1",
+      "profile_id": "returning",
+      "verdict": "CHECK",
+      "count": 6,
+      "checks": [
+        "R08",
+        "R14",
+        "R21",
+        "R22",
+        "R23",
+        "R26"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Percentile score (성적 80점) not a profile field; 중복지원 status unknown"
+    },
+    {
+      "notice_id": "ewha_national_2027_1",
+      "profile_id": "enrolled",
+      "verdict": "CHECK",
+      "count": 5,
+      "checks": [
+        "R08",
+        "R14",
+        "R22",
+        "R23",
+        "R26"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Percentile score (성적 80점) not a profile field"
+    },
+    {
+      "notice_id": "ewha_national_2027_1",
+      "profile_id": "freshman",
+      "verdict": "DOES_NOT_MEET",
+      "count": 2,
+      "checks": [
+        "R08",
+        "R09",
+        "R14",
+        "R21",
+        "R26"
+      ],
+      "fails": [
+        {
+          "id": "R22",
+          "summary": "Last-semester credits ≥ 12 AND Last-semester percentile score ≥ 70 (percentile is not a profile field)",
+          "calc": "Credits 0 < 12 ✗"
+        },
+        {
+          "id": "R23",
+          "summary": "Last-semester credits ≥ 12 AND Last-semester percentile score ≥ 80 (percentile is not a profile field) AND Household income bracket 가–라 (brackets 1–9)",
+          "calc": "Credits 0 < 12 ✗"
+        }
+      ],
+      "gold": "CHECK",
+      "gold_note": "신입생 row exists but the notice does not say whether freshmen are exempt from the 12-credit / 80-point standard"
+    },
+    {
+      "notice_id": "ewha_national_2027_1",
+      "profile_id": "international",
+      "verdict": "DOES_NOT_MEET",
+      "count": 2,
+      "checks": [
+        "R08",
+        "R14",
+        "R22",
+        "R23",
+        "R26"
+      ],
+      "fails": [
+        {
+          "id": "R09",
+          "summary": "Academic status must be one of: Returning after leave, Re-admitted student, Enrolled AND Korean nationality",
+          "calc": "Enrolled ∈ {Returning after leave, Re-admitted student, Enrolled}"
+        },
+        {
+          "id": "R21",
+          "summary": "Academic status must be one of: Enrolled AND Korean nationality AND Household income bracket 가–라 (brackets 1–9)",
+          "calc": "Enrolled ∈ {Enrolled}"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "Requires 대한민국 국적"
+    },
+    {
+      "notice_id": "hongik_national_2027_1",
+      "profile_id": "returning",
+      "verdict": "MEETS",
+      "count": 0,
+      "checks": [],
+      "fails": [],
+      "gold": "MEETS",
+      "gold_note": "All academic statuses accepted; income bracket 4 ≤ 9"
+    },
+    {
+      "notice_id": "hongik_national_2027_1",
+      "profile_id": "enrolled",
+      "verdict": "MEETS",
+      "count": 0,
+      "checks": [],
+      "fails": [],
+      "gold": "MEETS",
+      "gold_note": "All academic statuses accepted; income bracket 2 ≤ 9"
+    },
+    {
+      "notice_id": "hongik_national_2027_1",
+      "profile_id": "freshman",
+      "verdict": "MEETS",
+      "count": 0,
+      "checks": [],
+      "fails": [],
+      "gold": "MEETS",
+      "gold_note": "All academic statuses accepted; income bracket 3 ≤ 9"
+    },
+    {
+      "notice_id": "hongik_national_2027_1",
+      "profile_id": "international",
+      "verdict": "CHECK",
+      "count": 1,
+      "checks": [
+        "R01"
+      ],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Income bracket unknown — cannot confirm ≤ 9"
+    },
+    {
+      "notice_id": "inha_ilwoo_2027_1",
+      "profile_id": "returning",
+      "verdict": "DOES_NOT_MEET",
+      "count": 2,
+      "checks": [
+        "R10"
+      ],
+      "fails": [
+        {
+          "id": "R01",
+          "summary": "Academic status must be one of: Enrolled AND International student",
+          "calc": "Notice lists Enrolled — returning students need confirmation"
+        },
+        {
+          "id": "R12",
+          "summary": "GPA ≥ 3.7 (scale not stated)",
+          "calc": "GPA 3.4/4.5 < 3.7/4.5 — below 3.7 on either 4.3 or 4.5 scale ✗"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "International students only; GPA 3.4 < 3.7"
+    },
+    {
+      "notice_id": "inha_ilwoo_2027_1",
+      "profile_id": "enrolled",
+      "verdict": "DOES_NOT_MEET",
+      "count": 1,
+      "checks": [
+        "R12"
+      ],
+      "fails": [
+        {
+          "id": "R01",
+          "summary": "Academic status must be one of: Enrolled AND International student",
+          "calc": "Enrolled ∈ {Enrolled}"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "International students only"
+    },
+    {
+      "notice_id": "inha_ilwoo_2027_1",
+      "profile_id": "freshman",
+      "verdict": "DOES_NOT_MEET",
+      "count": 4,
+      "checks": [
+        "R12"
+      ],
+      "fails": [
+        {
+          "id": "R01",
+          "summary": "Academic status must be one of: Enrolled AND International student",
+          "calc": "Incoming freshman ∉ {Enrolled}"
+        },
+        {
+          "id": "R02",
+          "summary": "Excluded if: Incoming freshman",
+          "calc": "Your status (Incoming freshman) is excluded ✗"
+        },
+        {
+          "id": "R10",
+          "summary": "Academic status must be one of: Enrolled",
+          "calc": "Incoming freshman ∉ {Enrolled}"
+        },
+        {
+          "id": "R13",
+          "summary": "Last-semester credits ≥ 15 (exception: 9 credits in year 4, semester 8)",
+          "calc": "Credits 0 < 15 ✗"
+        }
+      ],
+      "gold": "DOES_NOT_MEET",
+      "gold_note": "International students only; incoming freshmen excluded"
+    },
+    {
+      "notice_id": "inha_ilwoo_2027_1",
+      "profile_id": "international",
+      "verdict": "MEETS",
+      "count": 0,
+      "checks": [],
+      "fails": [],
+      "gold": "MEETS",
+      "gold_note": "Enrolled international undergrad, GPA 3.9 ≥ 3.7, 18 ≥ 15 credits, not in excluded categories"
+    },
+    {
+      "notice_id": "sunykorea_spring2027",
+      "profile_id": "returning",
+      "verdict": "CHECK",
+      "count": 1,
+      "checks": [],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "Notice text contains only deadlines, links and notes — no eligibility rules to confirm"
+    },
+    {
+      "notice_id": "sunykorea_spring2027",
+      "profile_id": "enrolled",
+      "verdict": "CHECK",
+      "count": 1,
+      "checks": [],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "No eligibility rules in notice text"
+    },
+    {
+      "notice_id": "sunykorea_spring2027",
+      "profile_id": "freshman",
+      "verdict": "CHECK",
+      "count": 1,
+      "checks": [],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "No eligibility rules in notice text"
+    },
+    {
+      "notice_id": "sunykorea_spring2027",
+      "profile_id": "international",
+      "verdict": "CHECK",
+      "count": 1,
+      "checks": [],
+      "fails": [],
+      "gold": "CHECK",
+      "gold_note": "No eligibility rules in notice text"
+    }
+  ]
+}

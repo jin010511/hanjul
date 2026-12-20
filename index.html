@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanjul 한 줄 — Read the one line that decides your scholarship</title>
+  <meta name="description" content="Hanjul reads a scholarship notice, extracts every eligibility rule with its exact sentence, checks it against your profile, and answers MEETS / CHECK / DOES NOT MEET — entirely in your browser.">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f7f3ea'/%3E%3Ctext x='10' y='44' font-size='34' font-family='Georgia,serif' fill='%231b1b1b'%3EH%3C/text%3E%3Cpath d='M28 46 L54 18' stroke='%23b3261e' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <div>
+        <h1>Hanjul <span class="ko">한 줄</span></h1>
+        <p class="tagline">Read the one line that decides your scholarship.</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Hanjul steps">
+      <button role="tab" id="tab-notice" aria-controls="panel-notice" aria-selected="true" data-view="notice" class="tab"><span class="step">1</span> Notice</button>
+      <button role="tab" id="tab-profile" aria-controls="panel-profile" aria-selected="false" tabindex="-1" data-view="profile" class="tab"><span class="step">2</span> Profile</button>
+      <button role="tab" id="tab-verdict" aria-controls="panel-verdict" aria-selected="false" tabindex="-1" data-view="verdict" class="tab"><span class="step">3</span> Verdict</button>
+    </nav>
+  </header>
+
+  <div class="privacy-banner" role="note" aria-label="Privacy">
+    <span class="lock" aria-hidden="true">🔒</span>
+    <p><strong>Private by design.</strong> Everything stays in this tab: no account, no upload, no external LLM, and zero network requests after load. Your profile and tick marks are saved only in this browser’s <code>localStorage</code>.</p>
+    <button type="button" class="link-btn" id="clear-data">Clear saved data</button>
+  </div>
+
+  <main id="main">
+    <div id="loading" class="loading" role="status">Loading Hanjul’s models and notices…</div>
+
+    <!-- ============ 1 NOTICE ============ -->
+    <section id="panel-notice" class="view" role="tabpanel" aria-labelledby="tab-notice">
+      <div class="notice-layout">
+        <aside class="sources" aria-label="Notices">
+          <h2>Notices <span class="count" id="notice-count"></span></h2>
+          <p class="hint">Real 2027-1 scholarship notices collected 2026-12-21 (source link &amp; date on each).</p>
+          <ul id="notice-list" class="notice-list"></ul>
+          <details class="paste-box">
+            <summary>Paste your own notice</summary>
+            <label for="custom-text" class="sr-only">Paste scholarship notice text</label>
+            <textarea id="custom-text" rows="6" placeholder="Paste the full text of any Korean or English scholarship notice…"></textarea>
+            <button type="button" id="load-custom" class="btn btn-ink">Read pasted notice</button>
+            <p class="hint">The text never leaves this page. Everything is processed locally.</p>
+          </details>
+        </aside>
+
+        <article class="notice-paper" aria-label="Scholarship notice">
+          <header class="notice-head">
+            <div>
+              <p class="eyebrow" id="notice-institution"></p>
+              <h2 id="notice-title-en"></h2>
+              <p class="notice-title-ko" id="notice-title-ko" lang="ko"></p>
+            </div>
+            <div class="notice-meta">
+              <span id="notice-status" class="status-badge"></span>
+              <p id="notice-source-line" class="meta-line"></p>
+            </div>
+          </header>
+
+          <div class="legend" aria-label="Sentence colours">
+            <span class="chip chip-eligibility">Eligibility</span>
+            <span class="chip chip-exclusion">Exclusion</span>
+            <span class="chip chip-deadline">Deadline</span>
+            <span class="chip chip-document">Document</span>
+            <span class="chip chip-amount">Amount</span>
+            <span class="chip chip-process">Process</span>
+          </div>
+
+          <div id="notice-body" class="notice-body" lang="ko"></div>
+
+          <details class="glossary">
+            <summary>Glossary — Korean scholarship terms in plain English</summary>
+            <dl id="glossary-list"></dl>
+          </details>
+        </article>
+
+        <aside class="rules-pane" aria-label="Extracted rules">
+          <div class="rules-head">
+            <h2>Extracted rules <span class="count" id="rule-count"></span></h2>
+            <div class="rule-filters" role="group" aria-label="Filter rules">
+              <button type="button" class="filter-chip active" data-filter="all">All</button>
+              <button type="button" class="filter-chip" data-filter="REQUIRED">Required</button>
+              <button type="button" class="filter-chip" data-filter="EXCLUSION">Exclusion</button>
+              <button type="button" class="filter-chip" data-filter="UNPARSED">Unparsed</button>
+              <button type="button" class="filter-chip" data-filter="DEADLINE">Deadline</button>
+              <button type="button" class="filter-chip" data-filter="DOCUMENT">Document</button>
+            </div>
+          </div>
+          <p class="hint">Every rule keeps the exact sentence it came from. A rule whose quote is not found in the notice is voided. Click a quote to jump to the sentence.</p>
+          <div id="rule-list" class="rule-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ 2 PROFILE ============ -->
+    <section id="panel-profile" class="view" role="tabpanel" aria-labelledby="tab-profile" hidden>
+      <div class="profile-wrap">
+        <header class="section-head">
+          <h2>Your profile <span class="ko">내 정보</span></h2>
+          <p>Nine fields. Every field can be <em>“I don’t know”</em> — an unknown answer can never produce a green verdict. Nothing here leaves your browser.</p>
+        </header>
+
+        <div class="preset-row">
+          <span class="preset-label">Synthetic example profiles:</span>
+          <div id="preset-buttons" class="preset-buttons"></div>
+          <button type="button" class="btn btn-ghost" id="clear-profile">Clear to unknown</button>
+        </div>
+
+        <form id="profile-form" class="profile-form" autocomplete="off">
+          <div class="field-grid" id="profile-fields"></div>
+        </form>
+
+        <div class="profile-foot">
+          <p class="hint" id="profile-summary-line"></p>
+          <button type="button" class="btn btn-pen" id="go-verdict">Check this notice →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3 VERDICT ============ -->
+    <section id="panel-verdict" class="view" role="tabpanel" aria-labelledby="tab-verdict" hidden>
+      <div id="verdict-root" class="verdict-root"></div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <p><strong>Hanjul is not legal advice.</strong> It structures the notice text and shows its quotes; the scholarship office makes the final decision. Built for ForgeHacks December 2026 (AI + Education) — local-first, no server, no accounts.</p>
+  </footer>
+
+  <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

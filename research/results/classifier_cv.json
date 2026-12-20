@@ -1,0 +1,204 @@
+{
+  "model": "logreg char_wb(1-4)+word(1-2) tfidf",
+  "C": 4.0,
+  "char_max": 8000,
+  "word_max": 5000,
+  "cv": {
+    "eligibility": {
+      "precision": 0.7222,
+      "recall": 0.5856,
+      "f1": 0.6468,
+      "support": 111,
+      "tp": 65,
+      "fp": 25,
+      "fn": 46
+    },
+    "exclusion": {
+      "precision": 0.5532,
+      "recall": 0.4727,
+      "f1": 0.5098,
+      "support": 55,
+      "tp": 26,
+      "fp": 21,
+      "fn": 29
+    },
+    "deadline": {
+      "precision": 0.75,
+      "recall": 0.5526,
+      "f1": 0.6364,
+      "support": 38,
+      "tp": 21,
+      "fp": 7,
+      "fn": 17
+    },
+    "document": {
+      "precision": 0.7407,
+      "recall": 0.3175,
+      "f1": 0.4444,
+      "support": 63,
+      "tp": 20,
+      "fp": 7,
+      "fn": 43
+    },
+    "amount": {
+      "precision": 0.4444,
+      "recall": 0.1333,
+      "f1": 0.2051,
+      "support": 30,
+      "tp": 4,
+      "fp": 5,
+      "fn": 26
+    },
+    "process": {
+      "precision": 0.5541,
+      "recall": 0.4505,
+      "f1": 0.497,
+      "support": 91,
+      "tp": 41,
+      "fp": 33,
+      "fn": 50
+    },
+    "other": {
+      "precision": 0.4279,
+      "recall": 0.7355,
+      "f1": 0.541,
+      "support": 121,
+      "tp": 89,
+      "fp": 119,
+      "fn": 32
+    },
+    "macro_f1": 0.4972,
+    "content_macro_f1": 0.4899
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "test_notices": [
+        "ssu_internal_2027_1"
+      ],
+      "n_train": 347,
+      "n_test": 77,
+      "char_features": 4673,
+      "word_features": 628,
+      "macro_f1": 0.6216
+    },
+    {
+      "fold": 1,
+      "test_notices": [
+        "hongik_national_2027_1",
+        "inha_ilwoo_2027_1"
+      ],
+      "n_train": 338,
+      "n_test": 86,
+      "char_features": 4286,
+      "word_features": 547,
+      "macro_f1": 0.4089
+    },
+    {
+      "fold": 2,
+      "test_notices": [
+        "handong_guide_2027",
+        "sejong_national_2027_1"
+      ],
+      "n_train": 335,
+      "n_test": 89,
+      "char_features": 4755,
+      "word_features": 636,
+      "macro_f1": 0.5345
+    },
+    {
+      "fold": 3,
+      "test_notices": [
+        "ewha_national_2027_1",
+        "sunykorea_spring2027"
+      ],
+      "n_train": 340,
+      "n_test": 84,
+      "char_features": 4628,
+      "word_features": 579,
+      "macro_f1": 0.4635
+    },
+    {
+      "fold": 4,
+      "test_notices": [
+        "khu_kc_2027",
+        "pknu_unhae_2027",
+        "yonsei_assigned_2027_1"
+      ],
+      "n_train": 336,
+      "n_test": 88,
+      "char_features": 4597,
+      "word_features": 640,
+      "macro_f1": 0.4283
+    }
+  ],
+  "keyword_baseline": {
+    "eligibility": {
+      "precision": 0.6503,
+      "recall": 0.8378,
+      "f1": 0.7323,
+      "support": 111,
+      "tp": 93,
+      "fp": 50,
+      "fn": 18
+    },
+    "exclusion": {
+      "precision": 1.0,
+      "recall": 0.6909,
+      "f1": 0.8172,
+      "support": 55,
+      "tp": 38,
+      "fp": 0,
+      "fn": 17
+    },
+    "deadline": {
+      "precision": 0.6667,
+      "recall": 0.7895,
+      "f1": 0.7229,
+      "support": 38,
+      "tp": 30,
+      "fp": 15,
+      "fn": 8
+    },
+    "document": {
+      "precision": 0.8448,
+      "recall": 0.7778,
+      "f1": 0.8099,
+      "support": 63,
+      "tp": 49,
+      "fp": 9,
+      "fn": 14
+    },
+    "amount": {
+      "precision": 0.3467,
+      "recall": 0.8667,
+      "f1": 0.4952,
+      "support": 30,
+      "tp": 26,
+      "fp": 49,
+      "fn": 4
+    },
+    "process": {
+      "precision": 0.88,
+      "recall": 0.4835,
+      "f1": 0.6241,
+      "support": 91,
+      "tp": 44,
+      "fp": 6,
+      "fn": 47
+    },
+    "other": {
+      "precision": 0.6541,
+      "recall": 0.719,
+      "f1": 0.685,
+      "support": 121,
+      "tp": 87,
+      "fp": 46,
+      "fn": 34
+    },
+    "macro_f1": 0.6981,
+    "content_macro_f1": 0.7003
+  },
+  "n_sentences": 424,
+  "n_notices": 10
+}

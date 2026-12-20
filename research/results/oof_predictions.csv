@@ -1,0 +1,425 @@
+notice_id,sent_id,text,gold,predicted
+ewha_national_2027_1,1,2027학년도 1학기 한국장학재단 국가장학금 1차 신청 안내,other,other
+ewha_national_2027_1,2,• 재학생은 원칙적으로 국가장학금 1차 신청 기간에만 신청 가능.,eligibility;deadline,eligibility;deadline
+ewha_national_2027_1,3,"단, 부득이한 사유로 2차에 신청한 경우",other,exclusion;process
+ewha_national_2027_1,4,"재학 중 2회에 한하여 구제 신청이 자동 적용되며, 지원 여부는 심사 결과에 따라 달라질 수 있음",process,eligibility;exclusion
+ewha_national_2027_1,5,• 이화복지 장학금 수혜를 희망하는 학생은(학점등록생 포함) 소득구간 산정을 위하여 반드시 이화복지 장학금과 국가장학금을 각각 모두 신청하여야 함,eligibility;process,other
+ewha_national_2027_1,6,2027학년도 1학기 한국장학재단 국가장학금을 아래와 같이 안내하오니 신청하여 주시기 바랍니다.,other,other
+ewha_national_2027_1,7,"※ 교·내외 가계곤란 장학금은 국가장학금 신청 결과 산출되는 개인별 소득구간을 바탕으로 장학생을 심사, 선발하므로 이화복지 장학금을 비롯한 가계곤란 장학금 수혜 희망자는 반드시 국가장학금 신청 필요",eligibility;process,other
+ewha_national_2027_1,8,※ 국가장학금 또는 이화복지 장학금을 수혜하고자 하는 학생은 반드시 두 개 장학금을 각각 신청 필요,other,other
+ewha_national_2027_1,9,1. 신청 기간: 2026. 11. 24.(화) 9:00 ~ 2027. 1. 7.(목) 18:00,deadline,deadline
+ewha_national_2027_1,10,- 서류 제출/가구원 정보제공 동의: 2026. 11. 24.(화) 9:00 ~ 2027. 1. 14.(목) 18:00,deadline;document,deadline;document
+ewha_national_2027_1,11,- 소득구간 산정을 위해 가구원의 정보제공 동의를 반드시 신청해야 국가장학금 수혜 가능함,eligibility,eligibility;deadline
+ewha_national_2027_1,12,(가구원(부/모 또는 배우자)의 공동인증서 또는 금융인증서 필요),other,process
+ewha_national_2027_1,13,"- 부모님 두 분(아버지,어머니 모두) 각각 한국장학재단 홈페이지에서 가구원 정보제공 동의를 완료해야 하며, 한 분만 동의하면 국가장학금 심사 시 제외됨",exclusion;document;process,process
+ewha_national_2027_1,14,2. 신청 대상: 2027-1학기 재학 예정인 대한민국 국적의 학부 재학생(복학생 포함)/재입학생,eligibility,eligibility
+ewha_national_2027_1,15,- 온라인 신청 시 “학적구분” 및 “학과명”을 정확히 입력해야 함.,process,process
+ewha_national_2027_1,16,학적 구분란의 정보 잘못 입력시 심사 및 실행에 오류가 발생할 수 있음,process,exclusion
+ewha_national_2027_1,17,"(예: 2026-1학기 신입·편입·재입학한 학생의 2027-1학기 신청 학적구분은 학부 신입, 편입, 재입학이 아닌 “학부 재학”임)",process,eligibility
+ewha_national_2027_1,18,신청대상,eligibility,eligibility
+ewha_national_2027_1,19,학적구분,process,other
+ewha_national_2027_1,20,"모든 학부생 (2027-1학기 입학예정인 신입생, 편입생, 재입학생 제외)",eligibility;exclusion,eligibility;exclusion
+ewha_national_2027_1,21,재학생,other,eligibility
+ewha_national_2027_1,22,2027-1학기 입학예정 신입생,eligibility,other
+ewha_national_2027_1,23,신입생,eligibility,other
+ewha_national_2027_1,24,2027-1학기 입학예정 편입생,eligibility,other
+ewha_national_2027_1,25,편입생,eligibility,eligibility
+ewha_national_2027_1,26,2027-1학기 입학예정 재입학생,eligibility,eligibility
+ewha_national_2027_1,27,재입학생,eligibility,eligibility
+ewha_national_2027_1,28,"- 국가장학금 수혜 횟수 초과자는 국가장학금 선발은 불가능하나, 이화복지 장학금 선발 시 소득구간이 필요하므로,",eligibility;exclusion,eligibility;exclusion
+ewha_national_2027_1,29,이화복지 장학금을 신청한 학생은 반드시 국가장학금도 함께 신청해야 함,other,other
+ewha_national_2027_1,30,"- 재학생은 국가장학금 1차 신청이 원칙(단, 재학 중 2회에 한해 2차 신청 시 구제신청 자동 적용 후 심사 진행)",eligibility;process,eligibility;process
+ewha_national_2027_1,31,3. 신청 절차,process,process
+ewha_national_2027_1,32,가. 온라인 신청: 한국장학재단 홈페이지(www.kosaf.go.kr) 및 모바일 앱에서 신청,process,process
+ewha_national_2027_1,33,나. 서류 제출,deadline;document,document
+ewha_national_2027_1,34,1) 온라인 신청완료 후 다음 날(휴일 제외) 한국장학재단 홈페이지에 로그인하여 본인이 서류제출 대상 인지 확인 필요,exclusion;deadline;document;process,document;process
+ewha_national_2027_1,35,2) 한국장학재단에 서류 제출: 홈페이지 업로드 또는 모바일 앱 업로드,deadline;document;process,document;process
+ewha_national_2027_1,36,다. 가구원 정보제공 동의: 소득구간 산정을 위해 국가장학금 신청 마감 전에 가구원의 정보제공동의가 반드시 필요함,eligibility;deadline;document,eligibility
+ewha_national_2027_1,37,4. 선발 대상,eligibility,eligibility
+ewha_national_2027_1,38,가. 대상: 2027-1학기 재학 예정인 대한민국 국적의 학부생(정규등록 및 학점등록생) 중 소득구간 ‘가’~‘라’ 구간에 해당 및 아래 성적 기준을 충족하는 학생,eligibility,eligibility
+ewha_national_2027_1,39,나. 성적 기준,other,other
+ewha_national_2027_1,40,1) 기초‧차상위 학생: 직전학기 12학점 이상 이수 및 직전학기 성적 70점 이상,eligibility,eligibility
+ewha_national_2027_1,41,2) ‘가’~‘라’ 구간 학생: 직전학기 12학점 이상 이수 및 직전학기 성적 80점 이상,eligibility,eligibility
+ewha_national_2027_1,42,"* ‘가’ 구간은 직전학기 성적 70점~80점인 경우도 수혜 가능하므로 성적 기준을 충족하지 못하는 경우에도 우선 신청하도록 함 (단, 재학 중 2회에 한함)",eligibility,eligibility
+ewha_national_2027_1,43,3) 장애학생은 성적·이수학점 기준 없음,other,other
+ewha_national_2027_1,44,4) 재입학생은 성적·이수학점 기준 없음(첫 학기에 한함),eligibility,eligibility
+ewha_national_2027_1,45,※ 해당 기준은 2026-2학기 기준으로 한국장학재단 지침에 따라 향후 변경될 수 있음,other,exclusion
+ewha_national_2027_1,46,5. 기타,other,other
+ewha_national_2027_1,47,<학자금 대출 및 장학금 중복지원(이중지원) 유의사항>,other,other
+ewha_national_2027_1,48,ㅇ 중복지원이라 함은 한 학생이 동일 학기에 수혜받은 학자금 대출과 장학금의 총액이 등록금 전액 규모를 초과하는 경우를 뜻함,amount,other
+ewha_national_2027_1,49,"※ 학자금 대출: 한국장학재단 및 공무원연금관리공단, 사학연금관리공단 등의 모든 학자금 대출",other,other
+ewha_national_2027_1,50,"※ 장학금: 교내, 교외재단, 국가 등 모든 장학금",other,exclusion
+ewha_national_2027_1,51,"ㅇ 중복지원 학생의 경우 등록금 초과분을 대출 상환 또는 장학금 반환해야 하며, 중복지원 사유가 해소될 때까지",exclusion,exclusion;amount;process
+ewha_national_2027_1,52,한국장학재단의 학자금 대출 및 장학금 대상에서 제외됨,exclusion,other
+ewha_national_2027_1,53,"※ 한국장학재단 중복지원 내역이 있는 학생은 미 해소할 경우 2027-1학기 ‘이화복지’ 장학금 지급이 불가하므로, 확인 후 반드시 해소해야 함",exclusion;process,exclusion;process
+ewha_national_2027_1,54,6. 문의처: 한국장학재단 콜센터 1599-2000,process,process
+ewha_national_2027_1,55,▣ 학생처 장학복지팀 ▣,other,other
+ewha_national_2027_1,56,02-3277-2274,other,other
+handong_guide_2027,1,Handong Global University 2027 Spring Admission Guide - Scholarships for International Students,other,other
+handong_guide_2027,2,Scholarships for Enrolled Students,other,exclusion
+handong_guide_2027,3,Academic Performance Scholarship (Language Proficiency Required),other,document
+handong_guide_2027,4,Category,other,other
+handong_guide_2027,5,Criteria,other,other
+handong_guide_2027,6,Language Requirements (Mandatory),other,other
+handong_guide_2027,7,Korean proficiency: TOPIK Level 4 or higher OR,eligibility,eligibility
+handong_guide_2027,8,"English proficiency (TOEFL iBT 85, IELTS 6.0, New TEPS 430)",eligibility,other
+handong_guide_2027,9,GPA of Previous Semester,eligibility,eligibility
+handong_guide_2027,10,4.30~4.50 100% tuition waiver,eligibility;amount,other
+handong_guide_2027,11,3.50~4.29 50% tuition waiver,eligibility;amount,other
+handong_guide_2027,12,* Limited to students who complete 15 credits or more each semester.,eligibility,eligibility
+handong_guide_2027,13,* Disbursed only within regular semesters.,other,eligibility
+handong_guide_2027,14,* Maximum number of semesters for scholarship disbursement:,other,other
+handong_guide_2027,15,7 semesters for freshman admission / 5 semesters for 2nd-year transfers / 3 semesters for 3rd-year transfers.,other,other
+handong_guide_2027,16,* Overseas Korean (F-4) visa holders are excluded from scholarship eligibility.,exclusion,other
+handong_guide_2027,17,III.,other,other
+handong_guide_2027,18,General Scholarship Policy,other,other
+handong_guide_2027,19,"(1) If an applicant qualifies for multiple similar scholarships, only one scholarship will be awarded.",other,exclusion
+handong_guide_2027,20,(2) Applies to students admitted from 2027 academic year onward.,eligibility,other
+handong_guide_2027,21,(3) Loss of scholarship status if disciplined by the Disciplinary Committee.,exclusion,process
+handong_guide_2027,22,(4) Disbursed only within regular semesters.,other,eligibility
+handong_guide_2027,23,"(5) If a student obtains scholarship eligibility by submitting falsified documents or stating false facts, their scholarship status will be revoked immediately, and the full amount of the disbursed scholarship must be refunded.",exclusion;document,document;process
+handong_guide_2027,24,(6) Any change in nationality or visa status must be reported immediately to the Office of International Affairs (OIA).,eligibility,process
+handong_guide_2027,25,"If a status change is identified without prior notification, the full amount of the disbursed scholarship must be refunded.",exclusion;process,process
+handong_guide_2027,26,"(7) Upon acquiring an Overseas Korean (F-4) visa, it must be reported immediately to the Office of International Affairs (OIA).",other,other
+handong_guide_2027,27,(8) All GPAs mentioned in these guidelines are based on a 4.5 scale.,other,other
+handong_guide_2027,28,IV.,other,other
+hongik_national_2027_1,1,2027년 1학기 국가장학금 신청 (11.24~),other,eligibility
+hongik_national_2027_1,2,★★★ 신청 유의사항 ★★★ 꼭 읽어주세요 ★★★,other,other
+hongik_national_2027_1,3,★★ 2025년부터 지원대상 학자금지원구간(소득구간) 9구간까지 확대,eligibility,eligibility
+hongik_national_2027_1,4,★ 재학생은 국가장학금 1차 신청이 원칙!!!,eligibility;process,eligibility
+hongik_national_2027_1,5,"(단, 재학 중 2회에 한하여 구제신청 자동 적용 및 심사 가능- 2회기회 소진시 신청 불가)",exclusion,eligibility;exclusion;process
+hongik_national_2027_1,6,"★ 국가장학금 신청화면에서 [학적구분](신입 ∙ 재학 ∙ 편입 ∙ 재입학)을 잘못 입력했을 경우, 심사 오류 및 누락이 발생할 수 있으므로 반드시 정확하게 입력",process,process
+hongik_national_2027_1,7,[학부 신입] | 2027학년도 1학기 예비신입생,eligibility,eligibility
+hongik_national_2027_1,8,[학부 편입] | 2027학년도 1학기 예비편입생,eligibility,eligibility
+hongik_national_2027_1,9,[학부 재입학] | 2027학년도 1학기 재입학생,eligibility,eligibility
+hongik_national_2027_1,10,[학부 재학] | 2026년 2학기 및 이전 신입 ∙ 편입 ∙ 재입학생 및 2027년 1학기 재학생,eligibility,eligibility
+hongik_national_2027_1,11,★ 교내장학금(7종)은 국가장학금 1차 신청자만을 대상으로 심사하여 선발하니 교내장학금 수혜를 희망하는 학생은 반드시 국가장학금 1차 신청 요망,other,eligibility
+hongik_national_2027_1,12,★ 신청기간 중 먼저 신청한 학생부터 순차적으로 소득구간 산정 및 선정 절차가 진행되며 후반부로 갈수록 신청건이 몰려서 소득구간 산정 및 장학생 선발이 늦어질 수 있음.,eligibility;deadline;process,eligibility
+hongik_national_2027_1,13,이처럼 선발 절차가 늦어져 등록금 납부기간 이후에 장학금이 지급되는 경우 먼저 자비로 등록금을 납부해야 될 수 있으니 가급적 신청기간 초반에 신청하기 바람,deadline;process,exclusion
+hongik_national_2027_1,14,★ 한국장학재단 고객상담센터 : ☎ 1599-2000 (평일 9:00~18:00),process,process
+hongik_national_2027_1,15,2027년 1학기 국가장학금 신청을 아래와 같이 안내하오니 장학금을 희망하는 학생은 해당기간 내 신청하시기 바랍니다.,other,other
+hongik_national_2027_1,16,1. 신청기간 : 2026.11.24.(화) 9시 ~ 2027.1.7.(목) 18시,deadline,deadline
+hongik_national_2027_1,17,"* 신편입생, 복학생을 위한 추가 2차신청 추후 공고 예정",process,other
+hongik_national_2027_1,18,"* 재학생은 이번 1차 신청기간 신청이 원칙 (단, 재학 중 2회에 한하여 2차기간 신청 가능)",eligibility;deadline,eligibility;deadline;process
+hongik_national_2027_1,19,* 서류제출∙가구원 정보제공 동의 : 2026.11.24(화) 9시 ~ 2027.1.14(목) 18시,deadline;document,deadline;document
+hongik_national_2027_1,20,"* 주말∙공휴일 포함 24시간 신청가능 (단, 신청 마감일은 18시 종료)",eligibility;deadline,eligibility;deadline
+hongik_national_2027_1,21,"2. 신청대상 : 재학생, 신입생, 편입생, 재입학생, 복학생 등 모든 학적 신청 가능",eligibility,eligibility
+hongik_national_2027_1,22,3. 신청 방법 : 한국장학재단 모바일 앱 또는 홈페이지(www.kosaf.go.kr) 접속,process,process
+hongik_national_2027_1,23,"* 신청 전 준비사항 : 본인 명의 전자서명수단(공동/금융/민간인증서) 및 계좌번호, 부·모의 주민번호(기혼자는 배우자의 주민번호)",process,other
+inha_ilwoo_2027_1,1,2027-1 Ilwoo Foundation Scholarship Announcement (English),other,other
+inha_ilwoo_2027_1,2,1. Overview:,other,other
+inha_ilwoo_2027_1,3,This scholarship aims to select outstanding international students with excellent academic performance in order to provide a stable environment for academic focus and to nurture globally competent talents.,other,other
+inha_ilwoo_2027_1,4,2. Eligibility and Number of Awards (All conditions must be met),eligibility,process
+inha_ilwoo_2027_1,5,1) Eligible Applicants: International students currently enrolled in an undergraduate degree program at Inha University,eligibility,other
+inha_ilwoo_2027_1,6,"※ However, students falling under any of the following categories are not eligible:",exclusion,exclusion
+inha_ilwoo_2027_1,7,• Incoming freshmen for the Spring 2027 semester,exclusion,other
+inha_ilwoo_2027_1,8,• Students in extended semesters (including those expected to enter an extended semester),exclusion,other
+inha_ilwoo_2027_1,9,• Students scheduled for partial enrollment,exclusion,other
+inha_ilwoo_2027_1,10,2) Scope: Enrolled undergraduate students only,eligibility,other
+inha_ilwoo_2027_1,11,"3) Number of Recipients: Up to 8 students in total (4 students per track, 1 student per academic year)",process,eligibility
+inha_ilwoo_2027_1,12,"• English Track (ISE, IBT): 4 students (1 student per year from Year 1 to Year 4)",process,eligibility
+inha_ilwoo_2027_1,13,• Korean Track (All other majors): 4 students (1 student per year from Year 1 to Year 4),process,eligibility
+inha_ilwoo_2027_1,14,4) Scholarship Benefits: Full tuition fee waiver for the relevant semester (Applied as a tuition invoice reduction),amount,eligibility
+inha_ilwoo_2027_1,15,3. Application Requirements (All conditions must be met),eligibility,process
+inha_ilwoo_2027_1,16,1) Must be enrolled for the Spring Semester of the 2027 academic year,eligibility,process
+inha_ilwoo_2027_1,17,"※ If the student’s academic status for Spring 2027 is not “enrolled,” the scholarship may not be awarded.",exclusion,exclusion;process
+inha_ilwoo_2027_1,18,2) Minimum GPA of 3.7 or higher in the most recent regular semester,eligibility,eligibility
+inha_ilwoo_2027_1,19,3) Completion of at least 15 credits in the most recent regular semester,eligibility,other
+inha_ilwoo_2027_1,20,"※ For students in their 8th semester (or 10th semester for Architecture majors), a minimum of 9 credits is required.",eligibility,eligibility
+inha_ilwoo_2027_1,21,4. Selection Process,process,process
+inha_ilwoo_2027_1,22,Recipients will be selected through deliberation by the Scholarship Selection Committee under the Office of International Affairs based on the following criteria:,process,other
+inha_ilwoo_2027_1,23,1) Selection Standards and Principles,process,process
+inha_ilwoo_2027_1,24,"(1) One student with outstanding academic performance will be selected per academic year (Year 1 to Year 4) within both the English Track and Korean Track, totaling 8 recipients.",eligibility,other
+inha_ilwoo_2027_1,25,"(2) Considering fairness and diversity in scholarship distribution, selection is limited to one recipient per country (nationality) within the same track in principle.",eligibility,other
+inha_ilwoo_2027_1,26,"(3) If two or more candidates from the same country are nominated within the same track, the final recipient (1 student) will be determined in the following order of priority:",process,exclusion
+inha_ilwoo_2027_1,27,① Higher GPA in the most recent regular semester,eligibility,eligibility
+inha_ilwoo_2027_1,28,② Greater number of credits completed in the most recent regular semester,eligibility,other
+inha_ilwoo_2027_1,29,③ Higher academic year (Year 4 > Year 3 > Year 2 > Year 1),eligibility,other
+inha_ilwoo_2027_1,30,"(4) Notwithstanding criteria (1)–(3) above, if no eligible candidates from other countries are available, candidates from the same country may exceptionally be selected.",other,exclusion
+inha_ilwoo_2027_1,31,2) Tie-breaking priority (applied in the following order):,process,other
+inha_ilwoo_2027_1,32,"(1) Higher TOPIK score (Evaluation is based on the achieved level, regardless of the exam type or format, such as TOPIK I, TOPIK II, IBT, or PBT)",eligibility,other
+inha_ilwoo_2027_1,33,(2) Greater number of credits completed in the most recent semester,eligibility,other
+inha_ilwoo_2027_1,34,(3) Higher cumulative GPA (CGPA),eligibility,eligibility
+inha_ilwoo_2027_1,35,(4) Greater total number of completed credits,other,other
+inha_ilwoo_2027_1,36,"※ If a tie still remains after applying the above criteria, the final decision will be made by the Scholarship Selection Committee.",process,exclusion;document;process
+inha_ilwoo_2027_1,37,5. Required Documents (Applications with missing documents will be excluded),exclusion;document,other
+inha_ilwoo_2027_1,38,1) Scholarship Application Form (Appendix 1),document,process
+inha_ilwoo_2027_1,39,2) Personal Statement (Appendix 2),document,other
+inha_ilwoo_2027_1,40,3) Certificate of Enrollment or Certificate of student registration,document,other
+inha_ilwoo_2027_1,41,4) Official Academic Transcript,document,other
+inha_ilwoo_2027_1,42,5) TOPIK Score Report (if applicable),eligibility;document,other
+inha_ilwoo_2027_1,43,"6) Consent Form for Collection, Use, Provision, and Inquiry of Personal Information (Appendix 3)",document,other
+inha_ilwoo_2027_1,44,"※ Only documents issued on or after December 28, 2026 will be accepted.",document,other
+inha_ilwoo_2027_1,45,※ All documents must be originals and include the applicant’s handwritten signature.,document,process
+inha_ilwoo_2027_1,46,※ Do not staple documents together and do not submit double-sided prints.,document,document
+inha_ilwoo_2027_1,47,6. Application Deadline:,deadline,process
+inha_ilwoo_2027_1,48,"By 2:00 PM January 8, 2027 (Deadline strictly enforced)",deadline,deadline
+inha_ilwoo_2027_1,49,7. Submission Location:,process,other
+inha_ilwoo_2027_1,50,International Cooperation and Support Team,other,other
+inha_ilwoo_2027_1,51,"Room 313 (International Center), 3rd Floor, Student Building, Inha University (In-person submission only)",process,other
+inha_ilwoo_2027_1,52,Office Hours: 9:00 AM – 5:00 PM (Lunch break: 12:00 PM – 1:00 PM),process,other
+inha_ilwoo_2027_1,53,8. Important Notes,other,other
+inha_ilwoo_2027_1,54,1) The scholarship may not be awarded if issues arise during the foundation’s review process or if disqualification factors are identified.,exclusion;process,exclusion;document;process
+inha_ilwoo_2027_1,55,2) Selection results will be individually notified in early February 2027.,process,exclusion
+inha_ilwoo_2027_1,56,3) Attendance at the scholarship award ceremony is mandatory if held; absence may result in disqualification.,exclusion;process,exclusion
+inha_ilwoo_2027_1,57,4) Applicants who have already been recommended by the university to another external scholarship foundation during the current semester may be disqualified.,exclusion,document;process
+inha_ilwoo_2027_1,58,(That’s not always the case.),other,other
+inha_ilwoo_2027_1,59,5) Any changes to the details above will be determined and announced separately.,other,process
+inha_ilwoo_2027_1,60,※ Any matters not specified in this plan or difficult to apply shall be determined through deliberation by the Scholarship Selection Committee within the scope of the scholarship's purpose.,process,exclusion;process
+inha_ilwoo_2027_1,61,9. Contact Information:,process,other
+inha_ilwoo_2027_1,62,International Cooperation and Support Team,other,other
+inha_ilwoo_2027_1,63,Choonghwan Seo (Email: choonghwanseo99@inha.ac.kr),process,process
+khu_kc_2027,1,[공통_교외장학] 2027년도 제10기 KC미래장학재단 학부 장학생 모집 안내 (~12월 18일),other,other
+khu_kc_2027,2,1. 지원 대상,eligibility,eligibility
+khu_kc_2027,3,아래 요건을 모두 충족하는 학부 재학생,eligibility,eligibility
+khu_kc_2027,4,1) 이공계 대학의 우수 인재로서 장학금이 필요한 2~3학년 학부 재학생 (2027년도 기준),eligibility,eligibility
+khu_kc_2027,5,- 2027학년도에 휴학 계획이 없는 학생,eligibility,other
+khu_kc_2027,6,"2) 이과대학, 공과대학, 자연과학대학의 반도체 및 첨단소재 관련 학과/전공",eligibility,other
+khu_kc_2027,7,"- 서울C : 정보디스플레이학과, 미래정보디스플레이학부, 물리학과, 화학과,",other,other
+khu_kc_2027,8,"- 국제C : 기계공학, 소프트웨어학, 신소재공학(재료공학), 유기나노공학, 지능형반도체학, 융합전자공학, 전기·생체공학, 전자공학(전기 전자), 컴퓨터공학, 화학(화공)생명공학, 물리학, 화학 등",other,other
+khu_kc_2027,9,3) 전체 학기 평균평점 3.0/4.3(3.3/4.5) 이상,eligibility,eligibility
+khu_kc_2027,10,4) 한국장학재단 소득분위 9분위 이하(2026-2학기 소득분위 '라구간' 이하),eligibility,eligibility;process
+khu_kc_2027,11,2. 장학금 혜택,amount,other
+khu_kc_2027,12,- 장학금 종류: 학업장려금(생활비성 장학금),amount,other
+khu_kc_2027,13,- 장학금액: 학기당 400만 원(연간 800만 원),amount,other
+khu_kc_2027,14,"- 지원 기간: 전체 8학기 기준, 최대 6학기 지원",amount,other
+khu_kc_2027,15,- 타 민간장학재단으로부터 학업장려금(생활비성 장학금)을 중복 수혜할 수 없음,exclusion;amount,other
+khu_kc_2027,16,3. 장학생 혜택,other,eligibility
+khu_kc_2027,17,"- 장학생 네트워킹 참여: 졸업생, 재학생 간담회, 대학별 모임 등 지원",other,eligibility
+khu_kc_2027,18,- KC그룹 투어 프로그램 참여 기회 제공: 연 1회 반도체 장비 제조 현장 등 투어,other,other
+khu_kc_2027,19,4. 선발 절차 및 일정,process,other
+khu_kc_2027,20,- 접수 일정: ~ 12월 18일(금) 까지,deadline,other
+khu_kc_2027,21,- 신청 방법: 인포 21 신청,process,process
+khu_kc_2027,22,※ 장학증서 수여식은 2027. 2. 4.(목) 예정 (불참시 선발자격이 박탈될 수 있음),exclusion;process,process
+khu_kc_2027,23,5. 제출서류 및 유의사항,document,other
+khu_kc_2027,24,<제출서류>,document,document
+khu_kc_2027,25,1) KC미래장학재단 양식(첨부파일) 1부,document,other
+khu_kc_2027,26,"- 지도교수 추천서의 경우 서명 불인정, 양식 위 도장이 날인된 경우만 허용",document;process,exclusion
+khu_kc_2027,27,- 지도교수 부재 시 동일 학부 내 교수님 또는 학과장님께 추천 의뢰 가능,process,process
+khu_kc_2027,28,2) 재학증명서 1부,document,other
+khu_kc_2027,29,3) 전체학기 성적증명서 1부 (인포21 화면 캡처본은 허용하지 않음 - 원본 발급 필수),document,other
+khu_kc_2027,30,4) 장학금 수혜 확인서(학교 발급) 1부,document,eligibility;exclusion
+khu_kc_2027,31,5) 학자금지원구간(소득분위) 확인서 1부,document,other
+khu_kc_2027,32,6) 가족관계증명서 1부,document,other
+khu_kc_2027,33,"7) 건강, 장기요양보험료 납입 확인서 1부",document,other
+khu_kc_2027,34,8) 지방세 세목별 과세(납세)증명서 1부,document,other
+khu_kc_2027,35,제출 서류는 모두 하나의 PDF로 변환하여 제출하여야함,document,deadline;document
+khu_kc_2027,36,파일 암호화 또는 제출 서류가 미비할 시 선발되지 않을 수 있음,exclusion;document,deadline;document;process
+pknu_unhae_2027,1,[공지사항] 2027년도 (재)운해장학재단 장학생 선발 홍보,other,eligibility
+pknu_unhae_2027,2,2026.12.04,other,other
+pknu_unhae_2027,3,조회수 1580,other,other
+pknu_unhae_2027,4,[첨부1] 장학금 신청서 등(서식).hwpx [첨부2] 장학생 선발 모집 안내.pdf,document,other
+pknu_unhae_2027,5,< 2027년도 (재)운해장학재단 장학생 신청 안내 >,other,other
+pknu_unhae_2027,6,[신청 기간] ’26. 12. 11.(금) 09:00 ∼ 12. 16.(수) 16:00까지,deadline,deadline
+pknu_unhae_2027,7,"[신청 대상] 2026-1학기 평점 4.0이상, 12학점 이상 이수, 이공계열 3학년 이하의 만 27세 미만(2000년 1월1일 이후 출생자) 재학생",eligibility,eligibility
+pknu_unhae_2027,8,- 건축학전공 학생은 4학년까지 신청 가능,eligibility,eligibility
+pknu_unhae_2027,9,- 자유전공학부 학생은 이공계열로 전공 지원 예정인 학생 신청 가능,eligibility,eligibility
+pknu_unhae_2027,10,"(단, 이공계열 전공 미배정시 취소될수 있음)",eligibility;exclusion,other
+pknu_unhae_2027,11,- 2027-2학기 장학금 지급시 1학기 성적증명서 및 2학기 등록서류를 제출할 수 없는 경우 신청 불가,exclusion;document,exclusion
+pknu_unhae_2027,12,"(복학생, 전학, 휴학, 졸업, 해외 교환학생, 군입대 및 해외연수 예정자 등)",exclusion,other
+pknu_unhae_2027,13,[신청 방법] 부경AI 맞춤형장학 온라인 신청,process,process
+pknu_unhae_2027,14,- 부경포털시스템 로그인-부경AI-맞춤형장학(추천or검색)-해당장학 클릭,process,other
+pknu_unhae_2027,15,"※ 제출서류는 순서대로 합쳐서 1개의 파일(PDF, 파일명‘운해장학재단_학번_성명’)로 업로드, 교내 선발 확정자에 한하여 원본서류 학생복지과 12. 22(화) 16시까지 제출",document,deadline;document
+pknu_unhae_2027,16,[제출 서류],document,deadline;document
+pknu_unhae_2027,17,"- 장학금 신청지원서(2페이지로 작성 불가), 자기소개서, 학업계획서, 개인정보 동의서, 서약서 각 1부[첨부1]",exclusion;document,exclusion
+pknu_unhae_2027,18,"- 학자금 지원구간 통지서, 성적증명서 각 1부",eligibility;document,other
+pknu_unhae_2027,19,"- 주민등록등본 또는 가족관계증명서(주민등록번호는 앞 6자리만 표시, 가족사항 모두 기재) 1부",document,other
+pknu_unhae_2027,20,- 부모 및 학비 부담자의 2026년도분 지방세 세목별 과세증명서(재산세) 1부,document,other
+pknu_unhae_2027,21,"- (해당자) 기초생활수급자, 차상위계층, 결손가정 및 장애학생 증명서류 1부",document,other
+pknu_unhae_2027,22,"- (해당자) 수상경력, 어학, 자격사항 등 증빙서류 각 1부",document,other
+pknu_unhae_2027,23,[추진 일정],process,other
+pknu_unhae_2027,24,- 신청접수: 2026. 12. 11.(금) 09:00~ 12. 16.(수) 16:00,deadline,other
+pknu_unhae_2027,25,- 대상자 확정 및 알림: 2026. 12. 21.(월),eligibility;process,other
+pknu_unhae_2027,26,- 교내 선발자 원본서류 제출: 2026. 12. 22.(화) 16:00까지,deadline;document,deadline;document
+pknu_unhae_2027,27,- 장학생 추천: 2026. 12. 24.(목),process,process
+pknu_unhae_2027,28,- 최종 선발 및 장학증서 수여식(장학회): 2027. 2월 중,process,other
+pknu_unhae_2027,29,[기타 안내] 상세 내역은 장학생 추천 대상자 선발 모집 안내에서 확인 [첨부2],eligibility;process,other
+pknu_unhae_2027,30,[신청 문의] 학생복지과 051-629-5062,process,process
+sejong_national_2027_1,1,"2027-1 국가장학금(Ⅰ,Ⅱ) 및 에델바이스Ⅱ 신청안내",other,eligibility
+sejong_national_2027_1,2,"2027학년도 1학기 국가장학금 신청이 아래와 같이 진행될 예정이오니, 재학예정인 학생(대학원생, 글로벌지식교육원 제외)은 반드시 신청하시기 바랍니다.",exclusion,other
+sejong_national_2027_1,3,- 아 래 -,other,other
+sejong_national_2027_1,4,■ 대 상 자,other,eligibility
+sejong_national_2027_1,5,"- 신입생, 편입생, 재입학생, 복학예정자, 재학생",eligibility,eligibility
+sejong_national_2027_1,6,"(재학생은 1차 신청이 원칙이며, 2차 신청시 재학 중 2회에 한하여 구제신청 자동 적용 후 심사)",eligibility;process,eligibility;deadline;process
+sejong_national_2027_1,7,"- 초과학기 등록예정자 국가Ⅰ,Ⅱ유형 수혜 가능 (단, 에델바이스Ⅱ는 수혜불가)",eligibility;exclusion,eligibility;exclusion
+sejong_national_2027_1,8,■ 신청기간 : 2026. 11. 24(화) 오전9시 ~ 2027. 01. 07(목) 오후6시 (일요일·공휴일 포함 24시간 가능),deadline,eligibility;deadline
+sejong_national_2027_1,9,■ 서류제출 및 가구원동의 기간 : 2027. 01. 14 (목) 18시까지,deadline;document,deadline;document
+sejong_national_2027_1,10,■ 신청방법 : 한국장학재단 홈페이지(www.kosaf.go.kr) 국가Ⅰ유형 통합신청(공인인증서지참),process,process
+sejong_national_2027_1,11,(국가Ⅰ유형 신청자는 국가Ⅱ유형 및 에델바이스Ⅱ 별도 신청이 필요없음!!),other,process
+sejong_national_2027_1,12,■ 종류별 장학금액,amount,amount
+sejong_national_2027_1,13,※ 장학금 지급금액은 매학기 변동 가능!!,amount,exclusion;amount
+sejong_national_2027_1,14,구 분,other,other
+sejong_national_2027_1,15,국가Ⅰ유형,other,other
+sejong_national_2027_1,16,다자녀,other,other
+sejong_national_2027_1,17,국가Ⅱ유형,other,other
+sejong_national_2027_1,18,에델바이스Ⅱ,other,other
+sejong_national_2027_1,19,"첫째,둘째",other,other
+sejong_national_2027_1,20,셋째아,other,other
+sejong_national_2027_1,21,기초‧차상위,other,other
+sejong_national_2027_1,22,등록금전액,amount,other
+sejong_national_2027_1,23,등록금전액,amount,other
+sejong_national_2027_1,24,등록금전액,amount,other
+sejong_national_2027_1,25,추후공지예정,other,other
+sejong_national_2027_1,26,(전액장학생은 제외),exclusion,eligibility;exclusion;deadline
+sejong_national_2027_1,27,가 구간,eligibility,eligibility
+sejong_national_2027_1,28,"3,000,000원",amount,other
+sejong_national_2027_1,29,"3,050,000원",amount,other
+sejong_national_2027_1,30,나 구간,eligibility,other
+sejong_national_2027_1,31,"2,200,000원",amount,other
+sejong_national_2027_1,32,"2,525,000원",amount,other
+sejong_national_2027_1,33,다 구간,eligibility,other
+sejong_national_2027_1,34,"1,800,000원",amount,other
+sejong_national_2027_1,35,"2,325,000원",amount,other
+sejong_national_2027_1,36,라 구간,eligibility,other
+sejong_national_2027_1,37,"500,000원",amount,other
+sejong_national_2027_1,38,"675,000원",amount,other
+sejong_national_2027_1,39,"1,000,000원",amount,other
+sejong_national_2027_1,40,■ 심사항목,other,other
+sejong_national_2027_1,41,• 소득구간 심사 (첨부 매뉴얼 참조요망),eligibility,eligibility;process
+sejong_national_2027_1,42,"- ‘소득재산 조사’ : 소득구간 조사 횟수가 연 1회로 변경됨에 따라, 선택가능",eligibility,eligibility
+sejong_national_2027_1,43,• 성적기준 심사,other,process
+sejong_national_2027_1,44,"- 공통 : 직전학기 6학점 이상 취득하고, 백분위 성적 80점 이상 취득",eligibility,eligibility
+sejong_national_2027_1,45,①기초/차상위 : 백분위 성적 70점 이상 취득,eligibility,eligibility
+sejong_national_2027_1,46,"②신/편입생, 재입학생 및 장애인학생 : 성적 기준 미적용",eligibility,eligibility
+sejong_national_2027_1,47,③C학점 경고제 : 소득구간 '가 구간' 인자에 한하여 직전학기 성적이 70~80점미만인 경우도,eligibility,eligibility
+sejong_national_2027_1,48,최대지원횟수 내에서 2회에 한해 경고 후 수혜 가능,eligibility,eligibility
+sejong_national_2027_1,49,[‘학기재수강’ 신청자의 성적 심사 기준],other,other
+sejong_national_2027_1,50,① 대 상 자 : 2021년부터 시행된 ‘학기재수강’제도를 신청하여 해당 학기 성적을 재수강하고자 하는 자,other,eligibility
+sejong_national_2027_1,51,② 세부기준 : ‘학기재수강’제도 신청 여부와 관계없이 당시 취득하였던 원성적을 반영하여 심사,other,process
+sejong_national_2027_1,52,(예시) 김세종 학생의 성적,other,other
+sejong_national_2027_1,53,- 학기재수강 신청 학기 : 2020학년도 1학기 및 2학기 2개 학기 신청,other,eligibility
+sejong_national_2027_1,54,(상기 2개 학기 모두 재수강 예정),other,other
+sejong_national_2027_1,55,- 국가장학금 심사 기준 : 2020학년도 2학기 당시 취득하였던 ‘원성적’을 그대로,other,eligibility
+sejong_national_2027_1,56,반영하여 2021학년도 2학기 국가장학금 심사 진행,other,eligibility
+sejong_national_2027_1,57,■ 결과발표 : 2027년 2월중 홈페이지 공지예정 (등록금고지서 확인),process,process
+sejong_national_2027_1,58,※ 27년 2월 1일 이후 복학신청자는 개강 후 현금지급예정!!,process,other
+sejong_national_2027_1,59,■ 지급절차 : 학생계좌 입금 또는 학자금대출금 자동상환(학자금대출이용자에 한함),process,other
+sejong_national_2027_1,60,■ 학자금 지원구간 개편 예정 : 2027년 1학기부터 아래와 같이 학자금 지원구간 개편 예정,other,other
+sejong_national_2027_1,61,"■ 관련문의 : 한국장학재단 콜센타 1599-2000, 학생지원과 02-3408-4355",process,process
+ssu_internal_2027_1,1,2027학년도 1학기 교내장학금 신청 안내,other,other
+ssu_internal_2027_1,2,(재학생 및 복학예정자 대상),eligibility,eligibility
+ssu_internal_2027_1,3,※ 본교에서 지급되는 모든 교내장학금은 아래 국가장학금 신청기간 내 국가장학금을 신청하고 서류제출을 완료하여 소득분위가 조회된 학생을 대상으로만 수혜자를 선정합니다.,eligibility;deadline;document,eligibility
+ssu_internal_2027_1,4,"따라서, 교내장학금을 수혜하려는 모든 학생은 반드시 교내장학금과 국가장학금을 모두 신청하시기 바랍니다.",other,other
+ssu_internal_2027_1,5,- 국가장학금 신청결과 제공되는 학생의 소득분위정보를 장학생 선발에 활용,eligibility;process,other
+ssu_internal_2027_1,6,- 국가장학금은 반드시 매학기 신청(서류제출 및 가구원동의 포함)하여야 함,deadline;document,deadline;document
+ssu_internal_2027_1,7,1. 국가장학금 신청기간(1차): 2026.11.24.(화) 9:00 ∼ 2027.1.7.(목) 18:00까지,deadline,deadline
+ssu_internal_2027_1,8,※ 한국장학재단 누리집(www.kosaf.go.kr) 및 모바일 앱에서 학생 본인이 직접 신청,process,process
+ssu_internal_2027_1,9,"※ 재학생은 원칙적으로 1차 신청 기간에만 신청 가능하며, 2차 신청자는 재학 중 2회에 한하여 구제신청 자동 적용 및 심사 후 지원 가능(구제신청 적용여부 선택 불가)",eligibility;exclusion;deadline,eligibility;process
+ssu_internal_2027_1,10,2. 교내장학금 온라인 신청기간,deadline,deadline
+ssu_internal_2027_1,11,가. 온라인신청 및 서류제출기간: 2026.12.1.(화) 10:00 ∼ 2026.12.28.(월) 17:00 (2차: 2027.3.2.(화) ~ 2027.3.29.(월) 예정),deadline;document,deadline
+ssu_internal_2027_1,12,"※ 장학금 신청 전 반드시 ‘u-SAINT → 학사관리 → 학적정보 및 부가정보 → 은행계좌정보’ 본인 명의의 계좌정보 입력 여부 확인 후, 미입력 시 입력(필요시 수정) 후에 장학금신청을 해야 함(PC 사용 권장), 장학금 신청 페이지에서는 은행계좌정보 수정 및 신규 입력 안됨",process,exclusion;process
+ssu_internal_2027_1,13,※ u-SAINT 로그인 → 등록/장학 → 장학 → 교내장학금 신청 → 장학금 리스트에서 선택 후 신청,process,amount;process
+ssu_internal_2027_1,14,"※ 주말(공휴일 포함) 24시간 신청 가능(단, 시작일과 마감일 제외)",eligibility;exclusion;deadline,eligibility;deadline
+ssu_internal_2027_1,15,※ u-SAINT 신청 후 장학금 신청내역을 조회하여 장학금 신청이 정상적으로 완료되었는지 꼭 확인,other,process
+ssu_internal_2027_1,16,"나. 서류제출이 필요한 장학금의 경우, 교내장학금 온라인 신청기간 내 반드시 제출",deadline;document,deadline;document
+ssu_internal_2027_1,17,※ 방문 및 등기우편제출 가능(FAX 불가),exclusion;process,exclusion
+ssu_internal_2027_1,18,"※ 등기우편제출 시 교내장학금 온라인 신청기간 내 장학팀 도착분만 인정, 단, 전문자격시험합격자장학금의 경우 등기우편 제출 불가",exclusion;deadline;process,exclusion;deadline;document
+ssu_internal_2027_1,19,※ 서류는 제출일 기준 1개월 이내에 발급된 것만 인정됨,document,other
+ssu_internal_2027_1,20,3. 신청대상: 2027학년도 1학기 재학생 및 복학예정자,eligibility,eligibility
+ssu_internal_2027_1,21,4. 신청 장학금명(첨부 문서 참조),document,process
+ssu_internal_2027_1,22,": 비전장학금, 형제장학금, 목사자녀장학금, 동문자녀장학금,",other,other
+ssu_internal_2027_1,23,"전문자격시험합격자 장학금(1차 반액, 1차 전액, 최종 반액, 최종 전액)",other,other
+ssu_internal_2027_1,24,"※ 다음의 장학금은 교내장학금 신청기간 중 학생이 신청하지 않아도 되나, 장학금 수혜를 위해서는 2027-1학기 국가장학금은 반드시 신청해야 함에 유의",deadline,other
+ssu_internal_2027_1,25,구분,other,other
+ssu_internal_2027_1,26,장학금명,other,other
+ssu_internal_2027_1,27,비고,other,other
+ssu_internal_2027_1,28,입학시자격 취득,other,eligibility
+ssu_internal_2027_1,29,"입학성적우수장학금(베어드입학우수, AI입학우수),",other,other
+ssu_internal_2027_1,30,"특기자장학금, 숭실글로벌장학금,",other,other
+ssu_internal_2027_1,31,"국가유공자장학금, 북한이탈주민장학금,",other,other
+ssu_internal_2027_1,32,"장애학생장학금, 군위탁장학금",other,other
+ssu_internal_2027_1,33,학생지원팀에서 선발 예정(2월 초),other,process
+ssu_internal_2027_1,34,성적장학금,other,other
+ssu_internal_2027_1,35,백마성적우수장학금,other,other
+ssu_internal_2027_1,36,각 학과에서 추천 예정(2월 초),process,process
+ssu_internal_2027_1,37,기타,other,other
+ssu_internal_2027_1,38,봉사장학금,other,other
+ssu_internal_2027_1,39,학기 말 지급 예정,other,other
+ssu_internal_2027_1,40,국제교류장학금,other,other
+ssu_internal_2027_1,41,국제처에서 추천 예정(2월 초),process,process
+ssu_internal_2027_1,42,5. 교내장학생 자격요건,eligibility,other
+ssu_internal_2027_1,43,가. 2027학년도 1학기 국가장학금을 신청하고 서류제출(가구원동의 포함)을 완료한 자,deadline;document,other
+ssu_internal_2027_1,44,나. 2027학년도 1학기 재학생 및 복학(예정)자로 등록금 납부 예정인 자,eligibility,other
+ssu_internal_2027_1,45,1) 2027학년도 1학기 전 등록휴학 후 복학생은 모든 장학금 선발에서 제외(등록대체),eligibility;exclusion,exclusion
+ssu_internal_2027_1,46,"2) 미등록, 입학취소, 복학취소 등으로 인한 학적변동 시 모든 장학금 취소",exclusion,exclusion
+ssu_internal_2027_1,47,다. 직전학기 15학점 이상 이수한 자,eligibility,eligibility
+ssu_internal_2027_1,48,※ 2027년 1학기가 4학년 8학기인 자는 직전학기 12학점 이상,eligibility,eligibility
+ssu_internal_2027_1,49,※ 건축학부 건축학전공: 10학기인 자는 직전학기 12학점 이상 이수(1∼9학기는 15학점 이상),eligibility,eligibility
+ssu_internal_2027_1,50,라. 정규등록 8학기 이내인 자(건축학부 건축학전공: 정규등록 10학기 이내인 자),eligibility,other
+ssu_internal_2027_1,51,예1) 학기취소(유급 등) 1회 후 8학기 진학 예정인 경우: 9회 등록금 납부이므로 선발 불가,exclusion,exclusion
+ssu_internal_2027_1,52,예2) 학점 미이수로 9학기 진학예정인 경우: 9회 등록금 납부이므로 선발 불가,exclusion,exclusion
+ssu_internal_2027_1,53,6. 교내장학생 공통사항,other,other
+ssu_internal_2027_1,54,가. ☆중요☆ 모든 장학금은 수업료 범위 내에서 다음 순서에 따라 우선 지급합니다.,other,other
+ssu_internal_2027_1,55,① 교외(외부)장학금 ② 국가장학금 ③ 교내장학금,other,other
+ssu_internal_2027_1,56,나. 성적 및 취득학점 산정방법,other,other
+ssu_internal_2027_1,57,1) 평점평균(GPA) / 산술평균(100점만점) : F학점이 포함된 학적부성적 기준 산정,eligibility,eligibility
+ssu_internal_2027_1,58,2) 취득학점 산정시 F학점은 0학점 취득으로 인정되어 취득학점 산정에서 제외,exclusion,exclusion
+ssu_internal_2027_1,59,"다. 온라인으로 반드시 신청해야 하며, 제출서류가 있는 장학금에 한하여 서류제출",deadline;document,exclusion;document
+ssu_internal_2027_1,60,※ 제출기간 내 미제출시 장학생 선발대상에서 제외,eligibility;exclusion;deadline;document,exclusion
+ssu_internal_2027_1,61,라. 모든 교내장학금은 중복수혜 불가,exclusion,exclusion
+ssu_internal_2027_1,62,"1) 장학금간 중복신청은 가능하나, 신청 장학금 중 수혜금액이 큰 장학금으로 자동선발",other,amount
+ssu_internal_2027_1,63,"2) 중복수혜 가능 장학금: 국가장학금, 교외(외부)장학금, 근로장학금(교내/학과근로), 봉사장학금",eligibility,amount
+ssu_internal_2027_1,64,"- 수업료 범위 내 중복수혜 가능(근로장학금, 봉사장학금은 수업료 초과하여 수혜 가능, 단 해당 장학금 간 중복수혜 불가)",eligibility;exclusion,eligibility;exclusion
+ssu_internal_2027_1,65,마. 한국장학재단 중복지원(이중지원) 방지사업 안내,other,other
+ssu_internal_2027_1,66,"1) 한국장학재단 학자금대출금액(공무원학자금대출, 국방부 대출, 과 교내ㆍ외 장학금을 모두 합하여 수업료를 초과할 경우, 중복지원학생에 해당",other,other
+ssu_internal_2027_1,67,"2) 한국장학재단 콜센터와 통화하여, 중복지원여부를 해소해야 함(다음 학기 국가장학금및 학자금대출여부에 영향)",process,other
+ssu_internal_2027_1,68,7. 교내장학금별 선발자격 및 제출서류: 교내장학금 선발자격 및 제출서류 안내(첨부문서 참조),document,document
+ssu_internal_2027_1,69,8. 장학생 선정결과 발표 및 지급방식,process,process
+ssu_internal_2027_1,70,가. 2027년 2월 중순 발표 예정(u-SAINT - ‘등록/장학 – 장학 – 장학금 수혜내역’ 및 등록금 고지서 감면여부 확인 가능),amount;process,amount;process
+ssu_internal_2027_1,71,※ 형제장학금의 경우 학기 말 지급(6월 말~7월 초 지급),other,other
+ssu_internal_2027_1,72,나. 장학금 신청 시 계좌입력: u-SAINT > 학사관리 > 학적정보 > 부가정보 > 본인명의 개인계좌 필수 입력,other,process
+ssu_internal_2027_1,73,"다. 등록금 분할납부를 신청한 학생의 경우, 선발된 장학금 중 사전감면을 제외한 계좌지급장학금은 분할납부 최종 등록 확인 후 지급(6월 예정)",exclusion;amount;process,exclusion;process
+ssu_internal_2027_1,74,라. 비전장학금 지급범위 및 장학금액은 한국장학재단 국가장학금 정책 및 본교 사정에 따라매 학기 변경될 수 있음,amount,exclusion;process
+ssu_internal_2027_1,75,"마. 국가장학금 소득분위 산정 지연, 2차 복학신청 등의 사유로 사전감면이 불가할 경우 4월말~6월 초 중 u-SAINT 승인 및 순차적으로 사후지급 예정",eligibility;exclusion;amount,process
+ssu_internal_2027_1,76,2026. 12.,other,other
+ssu_internal_2027_1,77,학 생 처 장,other,other
+sunykorea_spring2027,1,Spring 2027 Scholarship/Financial Aid Application,process,other
+sunykorea_spring2027,2,Academic Affairs | Date Created 2026.12.02,other,other
+sunykorea_spring2027,3,Spring 2027 Scholarship/Financial Aid Application,process,other
+sunykorea_spring2027,4,"Application Deadline: December 2, 2026 - January 4, 2027, 11:59 PM",deadline,deadline
+sunykorea_spring2027,5,Application Link,process,other
+sunykorea_spring2027,6,Scholarship Application: Link HERE,process,other
+sunykorea_spring2027,7,Financial Aid Application: Link HERE,process,other
+sunykorea_spring2027,8,IEC Matriculating Student Financial Aid Application: Link HERE,process,other
+sunykorea_spring2027,9,History Makers Scholarship Application: Link HERE,process,other
+sunykorea_spring2027,10,Must-Read Documents Before Submission,other,document
+sunykorea_spring2027,11,Scholarship Guideline,document,other
+sunykorea_spring2027,12,Financial Aid Guideline,document,other
+sunykorea_spring2027,13,Financial Aid Required Documents Submission Guideline (Attached) *File updated,document,document
+sunykorea_spring2027,14,Scholarship/Financial Aid FAQ (Attached),document,other
+sunykorea_spring2027,15,Important Updates - Spring 2027 History Makers Scholarship,other,other
+sunykorea_spring2027,16,"The application process for the History Makers Scholarship has been updated to allow students to self-nominate, effective Spring 2027.",process,exclusion
+sunykorea_spring2027,17,"For detailed information, please click HERE.",other,other
+sunykorea_spring2027,18,"To apply, please download the application form attached at the top of this notice, and submit it via the Google Form link provided above.",document;process,other
+sunykorea_spring2027,19,Please also attach supporting documents that verify the experiences listed in your application form.,document,document
+sunykorea_spring2027,20,Important Notes,other,other
+sunykorea_spring2027,21,Late submissions will NOT be accepted under any circumstances and will result in the automatic cancellation of your submission without notification.,exclusion;process,process
+sunykorea_spring2027,22,"If you do not meet the renewal criteria for your admission scholarship, you must submit a scholarship appeal petition to academic.scholarship@sunykorea.ac.kr by January 6, 2027.",eligibility;deadline;document,other
+sunykorea_spring2027,23,Incomplete applications will NOT be reviewed.,exclusion,other
+sunykorea_spring2027,24,Documents submitted by email will NOT be accepted unless specifically requested via email.,exclusion;process,document
+sunykorea_spring2027,25,Additional documents may be requested during the review process if necessary.,document;process,exclusion
+sunykorea_spring2027,26,All sections must be completed truthfully and accurately.,process,other
+sunykorea_spring2027,27,Providing false information may result in denial.,exclusion,process
+sunykorea_spring2027,28,Responsible Department: Academic and Faculty Affairs | Email: academic.scholarship@sunykorea.ac.kr | Contact: 032-626-1115,process,other
+yonsei_assigned_2027_1,1,2027학년도 1학기 대학배정장학금 (진리/자유) 1차 신청 안내,other,other
+yonsei_assigned_2027_1,2,※ 2027학년도 1학기 대학배정장학금 (자유/진리) 신청 안내 (2026. 12. 22. ~ 2027. 1. 15.) ※,other,other
+yonsei_assigned_2027_1,3,* 신청 기간: 2026. 12. 22.(화) 10:00 ~ 2027. 1. 15.(금) 17:00,deadline,deadline
+yonsei_assigned_2027_1,4,* 신청 자격,eligibility,process
+yonsei_assigned_2027_1,5,"1) 2027-1학기 재학생/복학생 (직전학기 이수학점 12학점 이상, 학업성적 평량평균 2.5 이상)",eligibility,eligibility
+yonsei_assigned_2027_1,6,"2) 초과학기자, 졸업예정자복수전공생, 간호대학 진급자 신청 불가",eligibility;exclusion,exclusion;process
+yonsei_assigned_2027_1,7,"※ 의과대학, 치과대학, 간호대학, 언더우드국제대학, 글로벌인재대학, 미래캠퍼스 학생은 소속 대학의 장학금 규정에 의거하여 배정하므로 소속대학에 문의하시기 바랍니다.",process,other
+yonsei_assigned_2027_1,8,(각 학과 홈페이지에 공지된 별도 장학금 신청),process,process
+yonsei_assigned_2027_1,9,3) 직전학기에 교환학생으로 파견된 학생은 자유장학금만 신청 가능합니다.,eligibility,other
+yonsei_assigned_2027_1,10,(진리장학금 신청 불가),exclusion,exclusion
+yonsei_assigned_2027_1,11,* 신청 방법: 연세포탈서비스(PORTAL.YONSEI.AC.KR) → 로그인 → 학사정보시스템 → 학사행정 → 장학 → 대학배정장학금신청 → 장학금 종류 선택,amount;process,process
+yonsei_assigned_2027_1,12,"※ 자유 장학금 선택 시, 해당 학기 한국장학재단 소득분위가 있으면 별도의 증빙서류를 업로드 하지 않아도 됩니다.",eligibility;document,other
+yonsei_assigned_2027_1,13,* 선정 결과: 2027. 2월 등록금 납부 기간 고지서 출력 및 연세포탈→학적정보조회에서 확인 가능,process,amount;process
+yonsei_assigned_2027_1,14,※ 등록금 발행액에서 차감 예정으로 (고지 감면) 학생 계좌에 장학금액이 입금되지 않습니다.,exclusion;amount,amount
+yonsei_assigned_2027_1,15,* 유의사항,other,other
+yonsei_assigned_2027_1,16,※ 등록금 범위 내에서 국가장학금 동시 수혜 가능합니다.,eligibility;amount,eligibility
+yonsei_assigned_2027_1,17,※ 2027년도 1학기부터 한국장학재단 국가장학금 지원구간이 개편됨에 따라 기존 4구간 학생은 ‘나’ 구간으로 분류돼 전액 장학금 지원 대상에 해당하지 않습니다.,eligibility;exclusion,other
+yonsei_assigned_2027_1,18,해당 학생은 장학금 수혜 공백을 최소화할 수 있도록 대학배정장학금을 적극 신청하시기 바랍니다.,other,other
+yonsei_assigned_2027_1,19,※ 2027-1학기 휴학 시 장학금은 모두 취소되므로 복학하고자 하는 학기의 장학금 신청기간에 신청하시기 바랍니다.,exclusion;deadline,other
+yonsei_assigned_2027_1,20,※ 학기 시작 15일 이후 휴학/자퇴 신청하는 경우 장학금은 취소되고 해당시점까지의 등록금을 납부하여야 합니다.,exclusion,other
+yonsei_assigned_2027_1,21,※ 대학배정장학금 2차 심사는 각 학과의 사정에 따라 진행하지 않을 수 있으니 가급적 1차에 신청하시기 바랍니다.,other,other
+yonsei_assigned_2027_1,22,※ 보다 자세한 사항은 첨부파일을 확인하시기 바랍니다.,document,other

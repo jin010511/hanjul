@@ -1,0 +1,208 @@
+{
+  "schema": {
+    "enrollment": [
+      {
+        "value": "enrolled",
+        "label": "Enrolled (재학)"
+      },
+      {
+        "value": "leave",
+        "label": "On leave (휴학)"
+      },
+      {
+        "value": "returning",
+        "label": "Returning after leave (복학예정)"
+      },
+      {
+        "value": "graduating",
+        "label": "Graduating (졸업예정)"
+      },
+      {
+        "value": "freshman",
+        "label": "Incoming freshman (신입생)"
+      },
+      {
+        "value": "transfer",
+        "label": "Transfer student (편입생)"
+      },
+      {
+        "value": "readmission",
+        "label": "Re-admitted student (재입학생)"
+      },
+      {
+        "value": "exchange",
+        "label": "Exchange student (교환학생)"
+      },
+      {
+        "value": "extended",
+        "label": "Extended semester (초과학기)"
+      },
+      {
+        "value": "partial",
+        "label": "Partial enrollment (부분등록)"
+      },
+      {
+        "value": "unknown",
+        "label": "I don't know (모름)"
+      }
+    ],
+    "major": [
+      {
+        "value": "engineering",
+        "label": "Engineering (공학)"
+      },
+      {
+        "value": "natural",
+        "label": "Natural sciences (자연과학)"
+      },
+      {
+        "value": "humanities",
+        "label": "Humanities / Social (인문·사회)"
+      },
+      {
+        "value": "arts",
+        "label": "Arts / Physical education (예체능)"
+      },
+      {
+        "value": "medical",
+        "label": "Medical / Nursing (의약·간호)"
+      },
+      {
+        "value": "other",
+        "label": "Other"
+      },
+      {
+        "value": "unknown",
+        "label": "I don't know (모름)"
+      }
+    ],
+    "special": [
+      {
+        "value": "none",
+        "label": "None"
+      },
+      {
+        "value": "basic",
+        "label": "Basic livelihood recipient (기초생활수급자)"
+      },
+      {
+        "value": "near_poor",
+        "label": "Near-poor / second-lowest tier (차상위)"
+      },
+      {
+        "value": "disability",
+        "label": "Registered disability (장애)"
+      },
+      {
+        "value": "veteran",
+        "label": "Veteran / national merit (국가유공)"
+      },
+      {
+        "value": "multi_child",
+        "label": "Multi-child household (다자녀)"
+      },
+      {
+        "value": "unknown",
+        "label": "I don't know (모름)"
+      }
+    ],
+    "nationality": [
+      {
+        "value": "kr",
+        "label": "Korean national"
+      },
+      {
+        "value": "foreign",
+        "label": "International student"
+      },
+      {
+        "value": "unknown",
+        "label": "I don't know (모름)"
+      }
+    ],
+    "gpaScale": [
+      {
+        "value": "4.3",
+        "label": "4.3 scale"
+      },
+      {
+        "value": "4.5",
+        "label": "4.5 scale"
+      },
+      {
+        "value": "unknown",
+        "label": "I don't know (모름)"
+      }
+    ]
+  },
+  "presets": [
+    {
+      "id": "returning",
+      "name": "Returning after leave · 3rd year",
+      "note": "Synthetic example: took a leave of absence and plans to return in 2027-1.",
+      "profile": {
+        "enrollment": "returning",
+        "year": 3,
+        "credits": 18,
+        "gpa": 3.4,
+        "gpaScale": "4.5",
+        "income": 4,
+        "birthYear": 2004,
+        "major": "engineering",
+        "special": "none",
+        "nationality": "kr"
+      }
+    },
+    {
+      "id": "enrolled",
+      "name": "Enrolled · 3rd year",
+      "note": "Synthetic example: currently enrolled, good grades, lower income bracket.",
+      "profile": {
+        "enrollment": "enrolled",
+        "year": 3,
+        "credits": 18,
+        "gpa": 3.8,
+        "gpaScale": "4.5",
+        "income": 2,
+        "birthYear": 2004,
+        "major": "engineering",
+        "special": "none",
+        "nationality": "kr"
+      }
+    },
+    {
+      "id": "freshman",
+      "name": "Incoming freshman · 2027-1",
+      "note": "Synthetic example: first-year student admitted for 2027-1, no university credits yet.",
+      "profile": {
+        "enrollment": "freshman",
+        "year": 1,
+        "credits": 0,
+        "gpa": "unknown",
+        "gpaScale": "4.5",
+        "income": 3,
+        "birthYear": 2007,
+        "major": "humanities",
+        "special": "none",
+        "nationality": "kr"
+      }
+    },
+    {
+      "id": "international",
+      "name": "International student · 3rd year",
+      "note": "Synthetic example: international undergraduate, strong GPA, income bracket unknown.",
+      "profile": {
+        "enrollment": "enrolled",
+        "year": 3,
+        "credits": 18,
+        "gpa": 3.9,
+        "gpaScale": "4.5",
+        "income": "unknown",
+        "birthYear": 2004,
+        "major": "engineering",
+        "special": "unknown",
+        "nationality": "foreign"
+      }
+    }
+  ]
+}

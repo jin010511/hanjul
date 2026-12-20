@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ssu_internal_2027_1",
+    "institution": "Soongsil University",
+    "institution_ko": "숭실대학교",
+    "title_en": "2027-1 On-campus Scholarships — for enrolled & returning students",
+    "title_ko": "2027학년도 1학기 교내장학금 신청 안내 (재학생 및 복학예정자 대상)",
+    "date": "2026-12",
+    "url": "https://ai.ssu.ac.kr/api-server/resource/download/478",
+    "lang": "ko",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/ssu_internal.bin"
+  },
+  {
+    "id": "sejong_national_2027_1",
+    "institution": "Sejong University",
+    "institution_ko": "세종대학교",
+    "title_en": "2027-1 National Scholarship (Types I, II) & Edelweiss II — application guide",
+    "title_ko": "2027-1 국가장학금(Ⅰ,Ⅱ) 및 에델바이스Ⅱ 신청안내",
+    "date": "2026-12-07",
+    "url": "https://www.sejong.ac.kr/kor/intro/notice7.do?articleNo=897688&mode=view",
+    "lang": "ko",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/sejong.html"
+  },
+  {
+    "id": "khu_kc_2027",
+    "institution": "Kyung Hee University",
+    "institution_ko": "경희대학교",
+    "title_en": "2027 KC Future Scholarship Foundation — undergraduate scholarship (10th cohort)",
+    "title_ko": "[공통_교외장학] 2027년도 제10기 KC미래장학재단 학부 장학생 모집 안내 (~12월 18일)(수정)",
+    "date": "2026-12-16",
+    "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=560090&menuNo=12300032",
+    "lang": "ko",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/khu.html"
+  },
+  {
+    "id": "yonsei_assigned_2027_1",
+    "institution": "Yonsei University",
+    "institution_ko": "연세대학교",
+    "title_en": "2027-1 University-Assigned Scholarship (Jinri / Jayu) — 1st round",
+    "title_ko": "2027학년도 1학기 대학배정장학금 (진리/자유) 1차 신청 안내",
+    "date": "2026-12-17",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/945040/artclView.do",
+    "lang": "ko",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/yonsei.html"
+  },
+  {
+    "id": "pknu_unhae_2027",
+    "institution": "Pukyong National University",
+    "institution_ko": "부경대학교",
+    "title_en": "2027 Unhae Scholarship Foundation — scholarship selection notice",
+    "title_ko": "[공지사항] 2027년도 (재)운해장학재단 장학생 선발 홍보",
+    "date": "2026-12-04",
+    "url": "https://itc.pknu.ac.kr/html/06/01.php?category_idx=0&idx=529&keyword=&mode=read&pagenum=0&search_select=",
+    "lang": "ko",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/pknu.html"
+  },
+  {
+    "id": "ewha_national_2027_1",
+    "institution": "Ewha Womans University",
+    "institution_ko": "이화여자대학교",
+    "title_en": "2027-1 Korea Student Aid Foundation National Scholarship — 1st round application",
+    "title_ko": "[장학] [학부] 2027학년도 1학기 한국장학재단 국가장학금 1차 신청 안내",
+    "date": "2026-12",
+    "url": "https://cmsguide.ewha.ac.kr/naturea/data/notice.do?articleNo=803420&mode=view",
+    "lang": "ko",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/ewha.html"
+  },
+  {
+    "id": "hongik_national_2027_1",
+    "institution": "Hongik University",
+    "institution_ko": "홍익대학교",
+    "title_en": "2027-1 National Scholarship application (Nov 24 –)",
+    "title_ko": "2027년 1학기 국가장학금 신청 (11.24~)",
+    "date": "2026-11-18",
+    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?articleNo=160513&mode=view&noCat=24",
+    "lang": "ko",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/hongik.html"
+  },
+  {
+    "id": "inha_ilwoo_2027_1",
+    "institution": "Inha University",
+    "institution_ko": "인하대학교",
+    "title_en": "[External Scholarship] 2027-1 Ilwoo Foundation Scholarship Announcement (international students)",
+    "title_ko": "2027-1 일우재단 장학금 선발 안내 (외국인 학부생)",
+    "date": "2026-12-17",
+    "url": "https://eng.inha.ac.kr/bbs/kr/8/46484/artclView.do",
+    "lang": "en",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/inha_ilwoo.html"
+  },
+  {
+    "id": "sunykorea_spring2027",
+    "institution": "SUNY Korea",
+    "institution_ko": "SUNY Korea",
+    "title_en": "Spring 2027 Scholarship / Financial Aid Application",
+    "title_ko": "2027 봄학기 장학금·재정지원 신청 안내",
+    "date": "2026-12-02",
+    "url": "https://www.sunykorea.ac.kr/en/html/sub03/030507.html?GotoPage=1&mode=V&no=b5baab48df6869ed11d3ca8482deb6a2",
+    "lang": "en",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/sunykorea.html"
+  },
+  {
+    "id": "handong_guide_2027",
+    "institution": "Handong Global University",
+    "institution_ko": "한동대학교",
+    "title_en": "2027 Spring Admission Guide — Scholarships for International Students (excerpt)",
+    "title_ko": "2027 봄학기 입학 안내 — 국제학생 장학금 (발췌)",
+    "date": "2026",
+    "url": "https://www.handong.edu/ext/bbs/download.dcp?id=16397",
+    "lang": "en",
+    "collected_at": "2026-12-21",
+    "raw_file": "raw/handong.pdf"
+  }
+]
